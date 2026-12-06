@@ -38,6 +38,165 @@
 #  Les actualités sans PDF affichent ce texte.
 # =====================================================================
 
+- date: "2026-12-03"
+  type: info
+  theme: vie
+  titre: "Fermeture de la mairie et du Point Poste le jeudi 10 décembre"
+  resume: "Le secrétariat de mairie et le Point Poste seront exceptionnellement fermés le jeudi 10 décembre 2026, pour cause de formation."
+  pdf: "2026-12-03-fermeture-mairie-point-poste.pdf"
+  texte: |
+    <p><strong>Fermeture exceptionnelle</strong></p>
+    <p>Le secrétariat de mairie et le Point Poste seront fermés le <strong>jeudi 10 décembre 2026</strong>, pour cause de formation.</p>
+    <p>Merci de votre compréhension.</p>
+  en:
+    titre: "Town hall and post office counter closed on Thursday 10 December"
+    resume: "The town hall office and the post office counter will be exceptionally closed on Thursday 10 December 2026, due to staff training."
+    texte: |
+      <p><strong>Exceptional closure</strong></p>
+      <p>The town hall office and the post office counter (Point Poste) will be closed on <strong>Thursday 10 December 2026</strong>, due to staff training.</p>
+      <p>Thank you for your understanding.</p>
+  nl:
+    titre: "Gemeentehuis en postpunt gesloten op donderdag 10 december"
+    resume: "Het secretariaat van het gemeentehuis en het postpunt zijn op donderdag 10 december 2026 uitzonderlijk gesloten wegens een opleiding."
+    texte: |
+      <p><strong>Uitzonderlijke sluiting</strong></p>
+      <p>Het secretariaat van het gemeentehuis en het postpunt (Point Poste) zijn gesloten op <strong>donderdag 10 december 2026</strong>, wegens een opleiding.</p>
+      <p>Dank voor uw begrip.</p>
+
+- date: "2026-11-27"
+  type: info
+  theme: vie
+  titre: "France Services : permanences de décembre"
+  resume: "Le planning de décembre des permanences France Services. Celles de Menet, Saint-Étienne-de-Chomeil et Trizac sont annulées ce mois-ci, en raison du déménagement des services à Riom-ès-Montagnes."
+  pdf: "2026-11-27-france-services-decembre.pdf"
+  texte: |
+    <p>Les permanences France Services près de chez vous ! La Maison France Services vous accompagne dans vos démarches administratives du quotidien : santé, retraite, impôts, emploi, famille, logement, démarches en ligne…</p>
+    <p><strong>Pour ce mois-ci, les permanences délocalisées de Menet, Saint-Étienne-de-Chomeil et Trizac seront annulées</strong> en raison du déménagement des services dans les nouveaux locaux situés 3 place Charles-de-Gaulle à Riom-ès-Montagnes. Les conditions d'accueil du public et de fonctionnement des services durant le déménagement seront communiquées prochainement.</p>
+    <p>Celle de Collandres se déroulera le mois prochain.</p>
+    <p>Durant tout le mois de décembre, les permanences des différents organismes partenaires sont également assurées. Retrouvez les dates et horaires dans le planning des permanences ci-joint, repris ci-dessous. L'équipe France Services est à votre écoute pour vous accompagner dans vos démarches, gratuitement et au plus près de chez vous.</p>
+    <p><strong>Maison France Services</strong>, 3 place Charles-de-Gaulle, 15400 Riom-ès-Montagnes · <a href="tel:+33471782950">04&nbsp;71&nbsp;78&nbsp;29&nbsp;50</a> · <a href="mailto:efs@pays-gentiane.com">efs@pays-gentiane.com</a>. Ouverte du lundi au jeudi de 9 h à 12 h et de 14 h à 17 h, le vendredi de 9 h à 12 h.</p>
+    <p><strong>Permanences délocalisées en décembre :</strong></p>
+    <ul>
+      <li>mairie de Menet (le 1<sup>er</sup> mardi du mois, de 14 h à 16 h 30) : annulée ;</li>
+      <li>mairie de Saint-Étienne-de-Chomeil (le 2<sup>e</sup> jeudi du mois, de 14 h à 16 h 30) : annulée ;</li>
+      <li>agence postale de Trizac (le 3<sup>e</sup> vendredi du mois, de 9 h 30 à 11 h 30) : annulée ;</li>
+      <li>mairie de Collandres (tous les deux mois, le premier lundi, de 9 h 30 à 11 h 30) : pas ce mois-ci.</li>
+    </ul>
+    <p><strong>Organismes partenaires :</strong></p>
+    <ul>
+      <li>Caisse d'Allocations Familiales (CAF) : tous les jours en visio-accueil, sur rendez-vous au <a href="tel:+33471782950">04&nbsp;71&nbsp;78&nbsp;29&nbsp;50</a> ;</li>
+      <li>Caisse Primaire d'Assurance Maladie (CPAM) : tous les jours en visio-accueil, sur rendez-vous au <a href="tel:+33471782950">04&nbsp;71&nbsp;78&nbsp;29&nbsp;50</a> ;</li>
+      <li>Point justice (CDAD 15) : sur rendez-vous au <a href="tel:+33471430010">04&nbsp;71&nbsp;43&nbsp;00&nbsp;10</a> ;</li>
+      <li>Cantal Rénov' Énergie : sur rendez-vous au <a href="tel:+33471464900">04&nbsp;71&nbsp;46&nbsp;49&nbsp;00</a> ;</li>
+      <li>Cap Emploi : en permanence physique, sur rendez-vous au <a href="tel:+33471488900">04&nbsp;71&nbsp;48&nbsp;89&nbsp;00</a> ;</li>
+      <li>UDAF 15 : sur rendez-vous au <a href="tel:+33471434343">04&nbsp;71&nbsp;43&nbsp;43&nbsp;43</a> ;</li>
+      <li>Centre Interinstitutionnel de Bilan de Compétences (CIBC) : sur rendez-vous au <a href="tel:+33471480983">04&nbsp;71&nbsp;48&nbsp;09&nbsp;83</a> ;</li>
+      <li>CICAS, retraite complémentaire Agirc-Arrco : sur rendez-vous au <a href="tel:+33970660660">09&nbsp;70&nbsp;66&nbsp;06&nbsp;60</a> ;</li>
+      <li>Chambre de Commerce et d'Industrie (CCI) : sur rendez-vous au <a href="tel:+33471454040">04&nbsp;71&nbsp;45&nbsp;40&nbsp;40</a> ;</li>
+      <li>France Travail : sur convocation ;</li>
+      <li>CARSAT, service social : en permanence physique, sur rendez-vous au <a href="tel:3646">36&nbsp;46</a> (dire « Service social ») ;</li>
+      <li>Chambre des Métiers et de l'Artisanat du Cantal : sur rendez-vous au <a href="tel:+33471456505">04&nbsp;71&nbsp;45&nbsp;65&nbsp;05</a> ;</li>
+      <li>Mission Locale Hautes Terres : les 2<sup>es</sup> mardis et jeudis du mois, de 9 h à 12 h, en permanence physique, avec ou sans rendez-vous, au <a href="tel:+33471673111">04&nbsp;71&nbsp;67&nbsp;31&nbsp;11</a>.</li>
+    </ul>
+  en:
+    titre: "France Services: December drop-in sessions"
+    resume: "The December schedule of France Services sessions. The sessions in Menet, Saint-Étienne-de-Chomeil and Trizac are cancelled this month, as the services move to new premises in Riom-ès-Montagnes."
+    texte: |
+      <p>France Services drop-in sessions near you! The France Services centre helps you with everyday paperwork: health, pensions, taxes, employment, family, housing, online procedures…</p>
+      <p><strong>This month, the local drop-in sessions in Menet, Saint-Étienne-de-Chomeil and Trizac are cancelled</strong>, as the services are moving to new premises at 3 Place Charles-de-Gaulle in Riom-ès-Montagnes. Arrangements for receiving the public and for running the services during the move will be announced soon.</p>
+      <p>The Collandres session will take place next month.</p>
+      <p>Throughout December, the sessions of the various partner organisations also continue. The dates and times are in the attached schedule, reproduced below. The France Services team is here to help you with your paperwork, free of charge and close to home.</p>
+      <p><strong>France Services centre</strong>, 3 Place Charles-de-Gaulle, 15400 Riom-ès-Montagnes · <a href="tel:+33471782950">04&nbsp;71&nbsp;78&nbsp;29&nbsp;50</a> · <a href="mailto:efs@pays-gentiane.com">efs@pays-gentiane.com</a>. Open Monday to Thursday from 9:00 to 12:00 and from 14:00 to 17:00, and on Friday from 9:00 to 12:00.</p>
+      <p><strong>Local drop-in sessions in December:</strong></p>
+      <ul>
+        <li>Menet town hall (1st Tuesday of the month, from 14:00 to 16:30): cancelled;</li>
+        <li>Saint-Étienne-de-Chomeil town hall (2nd Thursday of the month, from 14:00 to 16:30): cancelled;</li>
+        <li>Trizac post office (3rd Friday of the month, from 9:30 to 11:30): cancelled;</li>
+        <li>Collandres town hall (every two months, on the first Monday, from 9:30 to 11:30): not this month.</li>
+      </ul>
+      <p><strong>Partner organisations:</strong></p>
+      <ul>
+        <li>Family allowance fund (CAF): every day by video call, by appointment on <a href="tel:+33471782950">04&nbsp;71&nbsp;78&nbsp;29&nbsp;50</a>;</li>
+        <li>Health insurance fund (CPAM): every day by video call, by appointment on <a href="tel:+33471782950">04&nbsp;71&nbsp;78&nbsp;29&nbsp;50</a>;</li>
+        <li>Legal advice point (CDAD 15): by appointment on <a href="tel:+33471430010">04&nbsp;71&nbsp;43&nbsp;00&nbsp;10</a>;</li>
+        <li>Cantal Rénov' Énergie (home energy renovation): by appointment on <a href="tel:+33471464900">04&nbsp;71&nbsp;46&nbsp;49&nbsp;00</a>;</li>
+        <li>Cap Emploi (employment for people with disabilities): in person, by appointment on <a href="tel:+33471488900">04&nbsp;71&nbsp;48&nbsp;89&nbsp;00</a>;</li>
+        <li>UDAF 15 (union of family associations): by appointment on <a href="tel:+33471434343">04&nbsp;71&nbsp;43&nbsp;43&nbsp;43</a>;</li>
+        <li>Inter-institutional skills assessment centre (CIBC): by appointment on <a href="tel:+33471480983">04&nbsp;71&nbsp;48&nbsp;09&nbsp;83</a>;</li>
+        <li>CICAS, Agirc-Arrco supplementary pensions: by appointment on <a href="tel:+33970660660">09&nbsp;70&nbsp;66&nbsp;06&nbsp;60</a>;</li>
+        <li>Chamber of Commerce and Industry (CCI): by appointment on <a href="tel:+33471454040">04&nbsp;71&nbsp;45&nbsp;40&nbsp;40</a>;</li>
+        <li>France Travail (public employment service): by invitation;</li>
+        <li>CARSAT, social service: in person, by appointment on <a href="tel:3646">36&nbsp;46</a> (say “<span lang="fr">Service social</span>”);</li>
+        <li>Chamber of Trades and Crafts of the Cantal: by appointment on <a href="tel:+33471456505">04&nbsp;71&nbsp;45&nbsp;65&nbsp;05</a>;</li>
+        <li>Mission Locale Hautes Terres (young people's employment): on the 2nd Tuesday and Thursday of the month, from 9:00 to 12:00, in person, with or without an appointment, on <a href="tel:+33471673111">04&nbsp;71&nbsp;67&nbsp;31&nbsp;11</a>.</li>
+      </ul>
+  nl:
+    titre: "France Services: spreekuren in december"
+    resume: "Het decemberschema van de France Services-spreekuren. De spreekuren in Menet, Saint-Étienne-de-Chomeil en Trizac vervallen deze maand door de verhuizing van de diensten naar Riom-ès-Montagnes."
+    texte: |
+      <p>France Services-spreekuren bij u in de buurt! Het France Services-centrum helpt u bij uw dagelijkse administratie: gezondheid, pensioen, belastingen, werk, gezin, huisvesting, online procedures…</p>
+      <p><strong>Deze maand vervallen de spreekuren op locatie in Menet, Saint-Étienne-de-Chomeil en Trizac</strong>, omdat de diensten verhuizen naar het nieuwe pand aan 3 Place Charles-de-Gaulle in Riom-ès-Montagnes. Hoe het publiek tijdens de verhuizing wordt ontvangen en hoe de diensten dan werken, wordt binnenkort bekendgemaakt.</p>
+      <p>Het spreekuur in Collandres vindt volgende maand plaats.</p>
+      <p>De hele maand december gaan ook de spreekuren van de verschillende partnerorganisaties door. De data en tijden staan in het bijgevoegde schema, dat hieronder is overgenomen. Het France Services-team staat voor u klaar om u gratis en dicht bij huis te helpen met uw administratie.</p>
+      <p><strong>France Services-centrum</strong>, 3 Place Charles-de-Gaulle, 15400 Riom-ès-Montagnes · <a href="tel:+33471782950">04&nbsp;71&nbsp;78&nbsp;29&nbsp;50</a> · <a href="mailto:efs@pays-gentiane.com">efs@pays-gentiane.com</a>. Open van maandag tot donderdag van 9.00 tot 12.00 uur en van 14.00 tot 17.00 uur, op vrijdag van 9.00 tot 12.00 uur.</p>
+      <p><strong>Spreekuren op locatie in december:</strong></p>
+      <ul>
+        <li>gemeentehuis van Menet (1e dinsdag van de maand, van 14.00 tot 16.30 uur): vervalt;</li>
+        <li>gemeentehuis van Saint-Étienne-de-Chomeil (2e donderdag van de maand, van 14.00 tot 16.30 uur): vervalt;</li>
+        <li>postkantoor van Trizac (3e vrijdag van de maand, van 9.30 tot 11.30 uur): vervalt;</li>
+        <li>gemeentehuis van Collandres (om de twee maanden, op de eerste maandag, van 9.30 tot 11.30 uur): niet deze maand.</li>
+      </ul>
+      <p><strong>Partnerorganisaties:</strong></p>
+      <ul>
+        <li>Kinderbijslagfonds (CAF): elke dag via videogesprek, op afspraak via <a href="tel:+33471782950">04&nbsp;71&nbsp;78&nbsp;29&nbsp;50</a>;</li>
+        <li>Ziektekostenverzekering (CPAM): elke dag via videogesprek, op afspraak via <a href="tel:+33471782950">04&nbsp;71&nbsp;78&nbsp;29&nbsp;50</a>;</li>
+        <li>Juridisch loket (CDAD 15): op afspraak via <a href="tel:+33471430010">04&nbsp;71&nbsp;43&nbsp;00&nbsp;10</a>;</li>
+        <li>Cantal Rénov' Énergie (energierenovatie van woningen): op afspraak via <a href="tel:+33471464900">04&nbsp;71&nbsp;46&nbsp;49&nbsp;00</a>;</li>
+        <li>Cap Emploi (werk voor mensen met een handicap): ter plaatse, op afspraak via <a href="tel:+33471488900">04&nbsp;71&nbsp;48&nbsp;89&nbsp;00</a>;</li>
+        <li>UDAF 15 (unie van gezinsverenigingen): op afspraak via <a href="tel:+33471434343">04&nbsp;71&nbsp;43&nbsp;43&nbsp;43</a>;</li>
+        <li>Centrum voor competentiebeoordeling (CIBC): op afspraak via <a href="tel:+33471480983">04&nbsp;71&nbsp;48&nbsp;09&nbsp;83</a>;</li>
+        <li>CICAS, aanvullend pensioen Agirc-Arrco: op afspraak via <a href="tel:+33970660660">09&nbsp;70&nbsp;66&nbsp;06&nbsp;60</a>;</li>
+        <li>Kamer van Koophandel en Industrie (CCI): op afspraak via <a href="tel:+33471454040">04&nbsp;71&nbsp;45&nbsp;40&nbsp;40</a>;</li>
+        <li>France Travail (openbare dienst voor arbeidsbemiddeling): op uitnodiging;</li>
+        <li>CARSAT, sociale dienst: ter plaatse, op afspraak via <a href="tel:3646">36&nbsp;46</a> (zeg ‘<span lang="fr">Service social</span>’);</li>
+        <li>Kamer van Ambachten van de Cantal: op afspraak via <a href="tel:+33471456505">04&nbsp;71&nbsp;45&nbsp;65&nbsp;05</a>;</li>
+        <li>Mission Locale Hautes Terres (werk voor jongeren): op de 2e dinsdag en donderdag van de maand, van 9.00 tot 12.00 uur, ter plaatse, met of zonder afspraak, via <a href="tel:+33471673111">04&nbsp;71&nbsp;67&nbsp;31&nbsp;11</a>.</li>
+      </ul>
+
+- date: "2026-11-27"
+  type: info
+  theme: vie
+  titre: "Décorations de Noël : appel aux habitants"
+  resume: "La commune installera un sapin naturel. Prêtez vos décorations de Noël en les déposant à la mairie, et venez aider à décorer le village : la journée se terminera par un goûter."
+  pdf: "2026-11-27-decorations-de-noel.pdf"
+  texte: |
+    <p><strong>Ensemble, faisons briller Noël à Saint-Bonnet-de-Condat !</strong></p>
+    <p>Cette année, pour répondre au souhait de nombreux habitants, nous installerons un sapin naturel afin de faire vivre la magie de Noël dans notre commune.</p>
+    <p><strong>Appel aux décorations de Noël.</strong> Vous avez des décorations de Noël que vous n'utilisez plus (boules, guirlandes, étoiles…) ? N'hésitez pas à nous les prêter le temps des fêtes en les déposant directement à la mairie.</p>
+    <p><strong>Envie de nous donner un coup de main ?</strong> Petits et grands, venez également nous aider à décorer notre village et partager un moment convivial qui se terminera autour d'un petit goûter ! Toutes les personnes souhaitant nous aider à installer les décorations sont les bienvenues.</p>
+    <p>Nous vous communiquerons la date dès l'arrivée de notre sapin.</p>
+    <p>Merci à tous pour votre participation !</p>
+  en:
+    titre: "Christmas decorations: a call to residents"
+    resume: "The municipality will put up a real Christmas tree. Lend your Christmas decorations by dropping them off at the town hall, and come and help decorate the village: the day will end with a snack."
+    texte: |
+      <p><strong>Let's make Christmas shine together in Saint-Bonnet-de-Condat!</strong></p>
+      <p>This year, as many residents have wished, we will put up a real Christmas tree to bring the magic of Christmas to our village.</p>
+      <p><strong>Call for Christmas decorations.</strong> Do you have Christmas decorations you no longer use (baubles, tinsel, stars…)? Feel free to lend them to us for the festive season by dropping them off at the town hall.</p>
+      <p><strong>Would you like to lend a hand?</strong> Young and old, come and help us decorate our village and share a friendly moment that will end with a snack! Everyone who would like to help us put up the decorations is welcome.</p>
+      <p>We will let you know the date as soon as our tree arrives.</p>
+      <p>Thank you all for taking part!</p>
+  nl:
+    titre: "Kerstversiering: oproep aan de inwoners"
+    resume: "De gemeente zet een echte kerstboom neer. Leen uw kerstversiering uit door ze af te geven bij het gemeentehuis, en help mee het dorp te versieren: de dag eindigt met een hapje en een drankje."
+    texte: |
+      <p><strong>Laten we samen Kerstmis laten stralen in Saint-Bonnet-de-Condat!</strong></p>
+      <p>Op verzoek van veel inwoners zetten we dit jaar een echte kerstboom neer, om de magie van Kerstmis in onze gemeente te laten leven.</p>
+      <p><strong>Oproep voor kerstversiering.</strong> Hebt u kerstversiering die u niet meer gebruikt (ballen, slingers, sterren…)? Leen ze ons gerust uit voor de feestdagen door ze rechtstreeks af te geven bij het gemeentehuis.</p>
+      <p><strong>Zin om een handje te helpen?</strong> Jong en oud, kom ook helpen ons dorp te versieren en een gezellig moment te delen, dat eindigt met een hapje en een drankje! Iedereen die wil helpen de versiering op te hangen, is welkom.</p>
+      <p>We maken de datum bekend zodra onze kerstboom er is.</p>
+      <p>Bedankt allemaal voor uw deelname!</p>
+
 - date: "2026-10-24"
   type: info
   theme: vie
