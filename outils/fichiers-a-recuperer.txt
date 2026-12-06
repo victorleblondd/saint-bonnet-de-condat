@@ -9,6 +9,9 @@
 # - Un fichier déjà présent dans le site n'est jamais téléchargé une deuxième fois.
 
 # Infos & Alertes : affiches et documents de la mairie
+https://panneau-pocket.s3.gra.perf.cloud.ovh.net/cache/sign_image/20875628946b112630e9aee0.73811824-1796286000.jpg/061e3034ffa4f17271a4b1ea4228af90  documents/infos-alertes/2026-12-03-fermeture-mairie-point-poste.pdf
+https://panneau-pocket.s3.gra.perf.cloud.ovh.net/cache/sign_image/12579248326b094f16600ec1.81038346-1795772182.jpg/b0645a1733867850aab52d8506389937  documents/infos-alertes/2026-11-27-france-services-decembre.pdf
+https://panneau-pocket.s3.gra.perf.cloud.ovh.net/cache/sign_image/15496763026b094db090a600.96048212-1795771824.jpg/a6241c6d52f79f2f7aabbc834c403baf  documents/infos-alertes/2026-11-27-decorations-de-noel.pdf
 https://panneau-pocket.s3.gra.perf.cloud.ovh.net/cache/sign_image/5824729906adc7360401925.67107842-1792832352.jpg/afb6e6b5ed8a81282c6d77758c4e4813  documents/infos-alertes/2026-10-24-plui-recensement-batiments-agricoles.pdf
 https://panneau-pocket.s3.gra.perf.cloud.ovh.net/cache/sign_image/10458061766ad8ad96c63244.39924942-1792585110.jpg/28458b8711d91fc0abfffa5075cf889e  documents/infos-alertes/2026-10-21-permanence-eclairage-public.pdf
 https://panneau-pocket.s3.gra.perf.cloud.ovh.net/cache/sign_image/11869760656adc8afb5cd7d8.48065187-1792838395.jpg/ed1b58e681eea8435a8457a4cb015131|https://panneau-pocket.s3.gra.perf.cloud.ovh.net/cache/sign_image/10239384806adc8b06196444.73168960-1792838406.jpg/098f5762365a0c645724b4152787cc7d  documents/infos-alertes/2026-10-18-ateliers-naturepure.pdf
