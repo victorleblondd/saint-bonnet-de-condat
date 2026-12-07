@@ -192,6 +192,19 @@ fr:
     langue_actuelle: "Les notifications arrivent en français."
     langue_changer: "Recevoir les notifications en français"
     langue_changee: "Les notifications arriveront désormais en français."
+  # Encadré « Ajouter à l'écran d'accueil » en bas des pages (_includes/ecran-accueil.html, assets/js/site.js)
+  ecran_accueil:
+    region: "Ajouter à l'écran d'accueil"
+    texte: "Ajouter à l'écran d'accueil"
+    installer: "Installer"
+    fermer: "Fermer"
+    ios_titre: "Ajouter à l'écran d'accueil"
+    ios_sous_titre: "Pour ouvrir le site de la commune en un geste, comme une application."
+    ios_etapes:
+      - 'Appuyez sur le bouton <strong>Partager</strong> de Safari (sur les versions récentes, il se trouve dans le menu <strong>«&nbsp;<span aria-hidden="true">⋯</span><span class="visuellement-cache">trois points</span>&nbsp;»</strong>).'
+      - 'Faites défiler la liste si besoin, puis appuyez sur <strong>«&nbsp;Sur l''écran d''accueil&nbsp;»</strong>.'
+      - 'Si l''option <strong>«&nbsp;Ouvrir comme app web&nbsp;»</strong> apparaît, laissez-la activée, puis appuyez sur <strong>«&nbsp;Ajouter&nbsp;»</strong>.'
+    ios_compris: "J'ai compris"
   # Page Tourisme : météo, qualité de l'air, randonnées (_includes/tourisme-*.html et assets/js/tourisme.js)
   tourisme:
     meteo_titre: "Météo et qualité de l'air"
@@ -582,6 +595,18 @@ en:
     langue_actuelle: "Notifications arrive in English when a translation is available, otherwise in French."
     langue_changer: "Receive notifications in English"
     langue_changee: "Notifications will now arrive in English."
+  ecran_accueil:
+    region: "Add to Home Screen"
+    texte: "Add to Home Screen"
+    installer: "Install"
+    fermer: "Close"
+    ios_titre: "Add to Home Screen"
+    ios_sous_titre: "To open the municipality's website in one tap, like an app."
+    ios_etapes:
+      - 'Tap Safari''s <strong>Share</strong> button (on recent versions, it is in the <strong>“<span aria-hidden="true">⋯</span><span class="visuellement-cache">three dots</span>”</strong> menu).'
+      - 'Scroll down the list if needed, then tap <strong>“Add to Home Screen”</strong>.'
+      - 'If the <strong>“Open as Web App”</strong> option appears, leave it turned on, then tap <strong>“Add”</strong>.'
+    ios_compris: "Got it"
   tourisme:
     meteo_titre: "Weather and air quality"
     meteo_intro: "In Saint-Bonnet-de-Condat village (about 900 m above sea level), updated each time you open the page."
@@ -971,6 +996,18 @@ nl:
     langue_actuelle: "Meldingen komen in het Nederlands als er een vertaling is, anders in het Frans."
     langue_changer: "Meldingen in het Nederlands ontvangen"
     langue_changee: "Meldingen komen voortaan in het Nederlands."
+  ecran_accueil:
+    region: "Zet op beginscherm"
+    texte: "Zet op beginscherm"
+    installer: "Installeren"
+    fermer: "Sluiten"
+    ios_titre: "Zet op beginscherm"
+    ios_sous_titre: "Om de website van de gemeente met één tik te openen, net als een app."
+    ios_etapes:
+      - 'Tik op de knop <strong>Deel</strong> van Safari (in recente versies staat die in het menu <strong>‘<span aria-hidden="true">⋯</span><span class="visuellement-cache">drie puntjes</span>’</strong>).'
+      - 'Scrol zo nodig omlaag in de lijst en tik op <strong>‘Zet op beginscherm’</strong>.'
+      - 'Als de optie <strong>‘Open als webapp’</strong> verschijnt, laat u die ingeschakeld en tikt u op <strong>‘Voeg toe’</strong>.'
+    ios_compris: "Begrepen"
   tourisme:
     meteo_titre: "Weer en luchtkwaliteit"
     meteo_intro: "In het dorp Saint-Bonnet-de-Condat (op ongeveer 900 m hoogte), bijgewerkt bij elk bezoek aan de pagina."
