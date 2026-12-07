@@ -19,6 +19,15 @@ redeviennent non applicables : le site ne comporte plus de profil d'altitude lé
 raccourci clavier ni de carte. Les drapeaux du sélecteur de langue et le lien de l'adresse de la mairie, évalués le
 28 octobre, sont inchangés.
 
+Mise à jour du 7 décembre 2026 : encadré « Ajouter à l'écran d'accueil » en bas des pages (Android et ordinateur :
+fenêtre d'installation du navigateur ; iPhone et iPad : fenêtre des étapes). Vérifié dans les trois langues (axe-core
+avec l'encadré affiché, de 320 à 1 280 px, et avec la fenêtre des étapes ouverte, thèmes clair et sombre : aucune
+violation ; validateur ; clavier, focus et ordre de tabulation ; 320 px avec l'espacement du texte agrandi ; animation
+réduite ; rien ne reste caché sous l'encadré en bas de page) : critères 7.1, 7.3, 10.7, 10.11, 10.12, 12.6, 12.8 et
+13.8 toujours conformes ; résultat inchangé. Le même jour, page Vie pratique : horaires de la déchetterie de Condat
+et encadré « Encombrants » mis à jour dans les trois langues, vérifiés à 320 px avec l'espacement du texte agrandi
+(chaque plage horaire reste sur une ligne, coupure de secours dans les cellules d'horaires).
+
 C = conforme · NC = non conforme · NA = non applicable
 
 ## Environnement et outils
@@ -107,9 +116,9 @@ modification, les 113 fichiers publiés ont été comparés un à un avec ceux d
 
 | Critère | Statut | Remarque |
 |---|---|---|
-| 7.1 Compatibilité avec les technologies d'assistance | C | Menu (`aria-expanded`), filtres (`aria-pressed`), diaporama (étiquettes), `details` natifs ; bandeau de proposition : région nommée (« Choix de la langue » / « Language choice » / « Taalkeuze »), lien et bouton natifs |
+| 7.1 Compatibilité avec les technologies d'assistance | C | Menu (`aria-expanded`), filtres (`aria-pressed`), diaporama (étiquettes), `details` natifs ; bandeau de proposition : région nommée (« Choix de la langue » / « Language choice » / « Taalkeuze »), lien et bouton natifs ; encadré « Ajouter à l'écran d'accueil » : `aside` nommé, boutons natifs, étapes dans un `dialog` natif nommé par son titre |
 | 7.2 Pertinence des alternatives | C | Sans JavaScript, toutes les actualités et tous les documents restent affichés, le sélecteur de langue reste un ensemble de liens ; message `noscript` pour les notifications |
-| 7.3 Contrôle au clavier et à la souris | C | Boutons et liens natifs ; après « Non merci », le focus passe au premier lien du bandeau du haut |
+| 7.3 Contrôle au clavier et à la souris | C | Boutons et liens natifs ; après « Non merci », le focus passe au premier lien du bandeau du haut ; encadré : après la croix, le focus passe au dernier lien du pied de page ; fenêtre des étapes : Échap la ferme et rend le focus à « Installer » |
 | 7.4 Changement de contexte | C | Aucune redirection automatique selon la langue du navigateur : le bandeau propose la page, le visiteur choisit |
 | 7.5 Messages de statut | C | Filtres : « N actualités affichées » / « N notices shown » / « N berichten getoond » (`role="status"`) ; état des notifications dans la langue de la page |
 
@@ -147,11 +156,11 @@ modification, les 113 fichiers publiés ont été comparés un à un avec ceux d
 | 10.4 Texte lisible à 200 % | C | Zoom 200 % et taille du texte 200 % |
 | 10.5 Couleurs de fond et de texte déclarées ensemble | C | |
 | 10.6 Liens visibles dans le texte | C | Liens soulignés |
-| 10.7 Focus visible | C | Contour de focus des drapeaux et des liens Komoot (page Tourisme) ; lien de licence des mentions légales traduites gardé sur une ligne (contour complet) |
+| 10.7 Focus visible | C | Contour de focus des drapeaux et des liens Komoot (page Tourisme) ; lien de licence des mentions légales traduites gardé sur une ligne (contour complet) ; boutons de l'encadré « Ajouter à l'écran d'accueil » |
 | 10.8 Contenus cachés | C | |
 | 10.9 Information pas donnée par la forme, la taille ou la position | C | |
 | 10.10 Idem, implémentation | C | |
-| 10.11 Affichage à 320 px sans défilement horizontal | C | Bandeau du haut, bandeau de proposition et liens Komoot de la page Tourisme passent à la ligne ; tableau des restrictions en néerlandais : coupures possibles dans les mots longs, il tient à 320 px ; avec l'espacement du texte agrandi, défilement dans sa zone (cas particulier des tableaux), zone atteignable au clavier |
+| 10.11 Affichage à 320 px sans défilement horizontal | C | Bandeau du haut, bandeau de proposition et liens Komoot de la page Tourisme passent à la ligne ; tableau des restrictions en néerlandais : coupures possibles dans les mots longs, il tient à 320 px ; avec l'espacement du texte agrandi, défilement dans sa zone (cas particulier des tableaux), zone atteignable au clavier ; encadré « Ajouter à l'écran d'accueil » sur deux lignes sous 560 px, le bas du pied de page rallongé de sa hauteur |
 | 10.12 Espacement du texte | C | |
 | 10.13 Contenus additionnels au survol ou au focus | NA | Seule l'infobulle native du navigateur (`title`) des drapeaux, hors du champ du critère |
 | 10.14 Contenus additionnels en CSS | C | Lien d'évitement visible au focus |
@@ -173,9 +182,9 @@ modification, les 113 fichiers publiés ont été comparés un à un avec ceux d
 | 12.3 Plan du site pertinent | C | Un plan par langue, avec les liens vers les plans des autres langues |
 | 12.4 Plan du site accessible de façon identique | C | Lien en bas de chaque page |
 | 12.5 Moteur de recherche | NA | |
-| 12.6 Zones atteignables ou évitables | C | Régions ARIA et lien d'évitement ; sélecteur de langue : `nav` nommée (« Langue du site » / « Site language » / « Taal van de website ») |
+| 12.6 Zones atteignables ou évitables | C | Régions ARIA et lien d'évitement ; sélecteur de langue : `nav` nommée (« Langue du site » / « Site language » / « Taal van de website ») ; encadré « Ajouter à l'écran d'accueil » : `aside` nommé |
 | 12.7 Lien d'évitement | C | Premier lien de chaque page, avant le bandeau de proposition |
-| 12.8 Ordre de tabulation | C | Lien d'évitement, bandeau de proposition, bandeau du haut (contacts, langues), en-tête, menu, contenu |
+| 12.8 Ordre de tabulation | C | Lien d'évitement, bandeau de proposition, bandeau du haut (contacts, langues), en-tête, menu, contenu, pied de page, puis encadré « Ajouter à l'écran d'accueil » (Installer, Fermer) |
 | 12.9 Pas de piège au clavier | C | |
 | 12.10 Raccourcis clavier à une touche | NA | |
 | 12.11 Contenus additionnels atteignables au clavier | C | Menu mobile, textes dépliables |
@@ -191,7 +200,7 @@ modification, les 113 fichiers publiés ont été comparés un à un avec ceux d
 | 13.5 Alternative aux contenus cryptiques | C | Symboles ⋯ et ⋮ (page Notifications) : texte masqué « trois points » / « three dots » / « drie puntjes » |
 | 13.6 Pertinence de l'alternative | C | |
 | 13.7 Flashs | NA | |
-| 13.8 Contenus en mouvement contrôlables | C | Diaporama : bouton pause, arrêt au survol, au focus et si l'animation est réduite |
+| 13.8 Contenus en mouvement contrôlables | C | Diaporama : bouton pause, arrêt au survol, au focus et si l'animation est réduite ; encadré « Ajouter à l'écran d'accueil » : apparition animée de 0,4 s, sans animation si le mouvement est réduit |
 | 13.9 Orientation de l'écran | C | |
 | 13.10 Gestes complexes | NA | |
 | 13.11 Annulation des actions au pointeur | C | |
