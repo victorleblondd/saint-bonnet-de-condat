@@ -55,5 +55,141 @@ types:
 # Années proposées dans le filtre
 annees: [2026, 2027]
 
-# Documents publiés (aucun pour le moment)
-documents: []
+# Documents publiés
+documents:
+  - date: "2026-12-04"
+    type: arrete-prefectoral
+    numero: "2026-1824"
+    titre: "Modification de l'arrêté préfectoral n°&nbsp;2026-111-DDT du 19 juin 2026 modifié relatif à l'ouverture et à la clôture de la chasse pour la campagne 2026-2027"
+    pdf: "2026-12-04-chasse-becassine-narse-de-lascols.pdf"
+    texte: |
+      <p><strong>Préfet du Cantal – Direction départementale des territoires</strong></p>
+      <p><strong>Arrêté n°&nbsp;2026-1824 portant modification de l'arrêté préfectoral n°&nbsp;2026-111-DDT du 19 juin 2026 modifié relatif à l'ouverture et à la clôture de la chasse pour la campagne 2026-2027</strong></p>
+      <p>Le préfet du Cantal,<br>Officier de l'Ordre national du Mérite,</p>
+      <p>Vu le Code de l'environnement, livre IV, titre II relatif à la chasse et notamment les articles L&nbsp;424-2 à L&nbsp;424-6&nbsp;;</p>
+      <p>Vu les articles R.424-1 à R.424-9 du Code de l'environnement fixant les modalités d'ouverture et de clôture de la chasse&nbsp;;</p>
+      <p>Vu le décret du 23 octobre 2024 portant nomination de monsieur Philippe Loos, préfet du Cantal&nbsp;;</p>
+      <p>Vu le décret n°&nbsp;2023-1363 du 28 décembre 2023 relatif à la réduction et à l'indemnisation des dégâts de grand gibier&nbsp;;</p>
+      <p>Vu l'arrêté ministériel du 24 mars 2006 relatif à l'ouverture de la chasse aux oiseaux de passage et au gibier d'eau&nbsp;;</p>
+      <p>Vu l'arrêté ministériel du 19 janvier 2009 relatif aux dates de fermeture de la chasse aux oiseaux de passage et au gibier d'eau&nbsp;;</p>
+      <p>Vu l'arrêté n°&nbsp;2026-111-DDT du 19 juin 2026 relatif à l'ouverture et à la clôture de la chasse pour la campagne 2026-2027&nbsp;;</p>
+      <p>Vu l'arrêté préfectoral n°&nbsp;2026-1773 portant modification de l'arrêté n°&nbsp;2026-111-DDT du 19 juin 2026 relatif à l'ouverture et à la clôture de la chasse pour la campagne 2026-2027&nbsp;;</p>
+      <p>Vu la décision du tribunal administratif en date du 3 novembre 2026 de Clermont-Ferrand de rejeter la requête de la ligue pour la protection des oiseaux qui demandait l'annulation de l'arrêté du 19 juin 2025 relatif à l'ouverture et à la clôture de la chasse pour la campagne 2025-2026 en tant qu'il permet ou à tout le moins n'interdit pas la chasse des bécassines des marais (<i lang="la">Gallinago gallinago</i>) et Bécassines sourde (<i lang="la">Lymnocryptes minimus</i>)&nbsp;;</p>
+      <p>Vu les avis des membres de la CDCFS consultés par voie électronique&nbsp;;</p>
+      <p>Vu les avis du public consulté du 10 au 30 novembre 2026&nbsp;;</p>
+      <p>Sur proposition du directeur départemental des territoires&nbsp;;</p>
+      <p><strong>Arrête&nbsp;:</strong></p>
+      <p><strong>Article 1<sup>er</sup>&nbsp;:</strong> La disposition concernant l'interdiction de la chasse de la Bécassine des marais sur le périmètre de la narse de Lascols, prévue à l'article 1 de l'arrêté préfectoral n°&nbsp;2026-111-DDT modifié du 19 juin 2026, est abrogée.</p>
+      <p><strong>Article 2&nbsp;:</strong> Les autres dispositions de l'article 1 et des autres articles de l'arrêté du 19 juin 2026 modifié restent inchangés.</p>
+      <p><strong>Article 3&nbsp;:</strong> La contestation du présent arrêté est possible, dans le délai de deux mois à compter de sa publication, soit par recours gracieux auprès du préfet, soit par recours hiérarchique auprès du ministre en charge de l'environnement, soit par recours contentieux auprès du Tribunal Administratif de Clermont-Ferrand. Le tribunal administratif peut être également saisi par l'application informatique «&nbsp;Télérecours citoyens&nbsp;» accessible par le site internet www.telerecours.fr.</p>
+      <p><strong>Article 4&nbsp;:</strong> Le secrétaire général de la préfecture du Cantal, les maires des communes du Cantal, le directeur départemental des territoires du Cantal, le commandant du groupement de gendarmerie, le directeur départemental de la police nationale, le directeur de l'agence montagne d'Auvergne de l'Office national des forêts, le chef du service départemental de l'Office français de la biodiversité, les lieutenants de louveterie, les agents assermentés de l'Office français de la biodiversité et de l'Office national des forêts, les gardes champêtres et les gardes particuliers assermentés sont chargés, chacun en ce qui le concerne, de l'exécution du présent arrêté qui sera affiché dans toutes les communes du Cantal et publié au recueil des actes administratifs de la préfecture du Cantal.</p>
+      <p>Fait à Aurillac, le 04/12/2026<br>Le préfet<br>Philippe LOOS</p>
+    en:
+      titre: "Amendment to prefectoral order No.&nbsp;2026-111-DDT of 19 June 2026, as amended, on the opening and closing of hunting for the 2026-2027 season"
+      texte: |
+        <p><strong>Prefect of Cantal – Departmental Directorate of Territories</strong></p>
+        <p><strong>Order No.&nbsp;2026-1824 amending prefectoral order No.&nbsp;2026-111-DDT of 19 June 2026, as amended, on the opening and closing of hunting for the 2026-2027 season</strong></p>
+        <p>The Prefect of Cantal,<br>Officer of the National Order of Merit,</p>
+        <p>Having regard to the Environmental Code, Book IV, Title II on hunting, in particular Articles L&nbsp;424-2 to L&nbsp;424-6;</p>
+        <p>Having regard to Articles R.424-1 to R.424-9 of the Environmental Code setting the rules for the opening and closing of hunting;</p>
+        <p>Having regard to the decree of 23 October 2024 appointing Mr Philippe Loos as Prefect of Cantal;</p>
+        <p>Having regard to Decree No.&nbsp;2023-1363 of 28 December 2023 on the reduction of and compensation for damage caused by big game;</p>
+        <p>Having regard to the ministerial order of 24 March 2006 on the opening of hunting for migratory birds and waterfowl;</p>
+        <p>Having regard to the ministerial order of 19 January 2009 on the closing dates for hunting migratory birds and waterfowl;</p>
+        <p>Having regard to order No.&nbsp;2026-111-DDT of 19 June 2026 on the opening and closing of hunting for the 2026-2027 season;</p>
+        <p>Having regard to prefectoral order No.&nbsp;2026-1773 amending order No.&nbsp;2026-111-DDT of 19 June 2026 on the opening and closing of hunting for the 2026-2027 season;</p>
+        <p>Having regard to the decision of the Administrative Court of Clermont-Ferrand of 3 November 2026 rejecting the application of the League for the Protection of Birds, which sought the annulment of the order of 19 June 2025 on the opening and closing of hunting for the 2025-2026 season insofar as it permits, or at least does not prohibit, the hunting of the common snipe (<i lang="la">Gallinago gallinago</i>) and the jack snipe (<i lang="la">Lymnocryptes minimus</i>);</p>
+        <p>Having regard to the opinions of the members of the CDCFS (departmental commission for hunting and wildlife) consulted electronically;</p>
+        <p>Having regard to the opinions of the public consulted from 10 to 30 November 2026;</p>
+        <p>On the proposal of the Departmental Director of Territories;</p>
+        <p><strong>Orders:</strong></p>
+        <p><strong>Article 1:</strong> The provision prohibiting the hunting of the common snipe within the perimeter of the Narse de Lascols wetland, laid down in Article 1 of prefectoral order No.&nbsp;2026-111-DDT of 19 June 2026, as amended, is repealed.</p>
+        <p><strong>Article 2:</strong> The other provisions of Article 1 and the other articles of the order of 19 June 2026, as amended, remain unchanged.</p>
+        <p><strong>Article 3:</strong> This order may be challenged within two months of its publication, either by an informal appeal to the Prefect, or by a hierarchical appeal to the minister responsible for the environment, or by a legal challenge before the Administrative Court of Clermont-Ferrand. The Administrative Court may also be contacted through the “Télérecours citoyens” application, available on the website www.telerecours.fr.</p>
+        <p><strong>Article 4:</strong> The Secretary General of the Cantal prefecture, the mayors of the municipalities of Cantal, the Departmental Director of Territories of Cantal, the commander of the gendarmerie group, the Departmental Director of the National Police, the director of the Auvergne mountain agency of the National Forests Office, the head of the departmental service of the French Biodiversity Agency, the wildlife control officers, the sworn officers of the French Biodiversity Agency and of the National Forests Office, the rural police officers and the sworn private wardens are each responsible, as far as they are concerned, for implementing this order, which will be posted in all the municipalities of Cantal and published in the collection of administrative acts of the Cantal prefecture.</p>
+        <p>Done at Aurillac, 4 December 2026<br>The Prefect<br>Philippe LOOS</p>
+    nl:
+      titre: "Wijziging van prefectoraal besluit nr.&nbsp;2026-111-DDT van 19 juni 2026, zoals gewijzigd, betreffende de opening en sluiting van de jacht voor het seizoen 2026-2027"
+      texte: |
+        <p><strong>Prefect van Cantal – Departementale Directie van de Territoria</strong></p>
+        <p><strong>Besluit nr.&nbsp;2026-1824 tot wijziging van prefectoraal besluit nr.&nbsp;2026-111-DDT van 19 juni 2026, zoals gewijzigd, betreffende de opening en sluiting van de jacht voor het seizoen 2026-2027</strong></p>
+        <p>De prefect van Cantal,<br>Officier in de Nationale Orde van Verdienste,</p>
+        <p>Gelet op het Milieuwetboek, boek IV, titel II betreffende de jacht, en met name de artikelen L&nbsp;424-2 tot L&nbsp;424-6;</p>
+        <p>Gelet op de artikelen R.424-1 tot R.424-9 van het Milieuwetboek tot vaststelling van de regels voor de opening en sluiting van de jacht;</p>
+        <p>Gelet op het decreet van 23 oktober 2024 tot benoeming van de heer Philippe Loos tot prefect van Cantal;</p>
+        <p>Gelet op decreet nr.&nbsp;2023-1363 van 28 december 2023 betreffende de beperking en vergoeding van schade door grofwild;</p>
+        <p>Gelet op het ministerieel besluit van 24 maart 2006 betreffende de opening van de jacht op trekvogels en waterwild;</p>
+        <p>Gelet op het ministerieel besluit van 19 januari 2009 betreffende de sluitingsdata van de jacht op trekvogels en waterwild;</p>
+        <p>Gelet op besluit nr.&nbsp;2026-111-DDT van 19 juni 2026 betreffende de opening en sluiting van de jacht voor het seizoen 2026-2027;</p>
+        <p>Gelet op prefectoraal besluit nr.&nbsp;2026-1773 tot wijziging van besluit nr.&nbsp;2026-111-DDT van 19 juni 2026 betreffende de opening en sluiting van de jacht voor het seizoen 2026-2027;</p>
+        <p>Gelet op de beslissing van de administratieve rechtbank van Clermont-Ferrand van 3 november 2026 tot verwerping van het verzoek van de liga voor de bescherming van vogels om nietigverklaring van het besluit van 19 juni 2025 betreffende de opening en sluiting van de jacht voor het seizoen 2025-2026, voor zover het de jacht op de watersnip (<i lang="la">Gallinago gallinago</i>) en het bokje (<i lang="la">Lymnocryptes minimus</i>) toestaat of in elk geval niet verbiedt;</p>
+        <p>Gelet op de adviezen van de leden van de CDCFS (departementale commissie voor de jacht en de wilde fauna), elektronisch geraadpleegd;</p>
+        <p>Gelet op de adviezen van het publiek, geraadpleegd van 10 tot en met 30 november 2026;</p>
+        <p>Op voorstel van de departementale directeur van de territoria;</p>
+        <p><strong>Besluit:</strong></p>
+        <p><strong>Artikel 1:</strong> De bepaling betreffende het verbod op de jacht op de watersnip binnen de perimeter van het moerasgebied Narse de Lascols, opgenomen in artikel 1 van prefectoraal besluit nr.&nbsp;2026-111-DDT van 19 juni 2026, zoals gewijzigd, wordt ingetrokken.</p>
+        <p><strong>Artikel 2:</strong> De overige bepalingen van artikel 1 en de overige artikelen van het besluit van 19 juni 2026, zoals gewijzigd, blijven ongewijzigd.</p>
+        <p><strong>Artikel 3:</strong> Tegen dit besluit kan binnen twee maanden na de bekendmaking ervan bezwaar worden gemaakt: met een willig beroep bij de prefect, met een hiërarchisch beroep bij de minister die bevoegd is voor het milieu, of met een beroep bij de administratieve rechtbank van Clermont-Ferrand. Een beroep bij de administratieve rechtbank kan ook worden ingesteld via de toepassing ‘Télérecours citoyens’ op de website www.telerecours.fr.</p>
+        <p><strong>Artikel 4:</strong> De secretaris-generaal van de prefectuur van Cantal, de burgemeesters van de gemeenten van Cantal, de departementale directeur van de territoria van Cantal, de commandant van de gendarmeriegroep, de departementale directeur van de nationale politie, de directeur van het bergagentschap Auvergne van de Nationale Bosdienst, het hoofd van de departementale dienst van het Franse Bureau voor de Biodiversiteit, de officieren voor wildbeheer, de beëdigde medewerkers van het Franse Bureau voor de Biodiversiteit en van de Nationale Bosdienst, de veldwachters en de beëdigde particuliere bewakers zijn, ieder voor wat hem betreft, belast met de uitvoering van dit besluit, dat in alle gemeenten van Cantal wordt aangeplakt en wordt bekendgemaakt in de verzameling van bestuurshandelingen van de prefectuur van Cantal.</p>
+        <p>Gedaan te Aurillac, 4 december 2026<br>De prefect<br>Philippe LOOS</p>
+
+  - date: "2026-12-04"
+    type: arrete-prefectoral
+    numero: "2026-1823"
+    titre: "Abrogation de l'arrêté n°&nbsp;2026-112-DDT du 19 juin 2026 relatif à l'exercice de la vénerie du blaireau en période complémentaire pour la campagne 2026-2027 (1er juillet 2026 au 30 juin 2027)"
+    pdf: "2026-12-04-venerie-blaireau-periode-complementaire.pdf"
+    texte: |
+      <p><strong>Préfet du Cantal – Direction départementale des territoires</strong></p>
+      <p><strong>Arrêté n°&nbsp;2026-1823 portant abrogation de l'arrêté n°&nbsp;2026-112-DDT du 19 juin 2026 relatif à l'exercice de la vénerie du blaireau en période complémentaire pour la campagne 2026-2027 (1er juillet 2026 au 30 juin 2027)</strong></p>
+      <p>Le préfet du Cantal,<br>Officier de l'Ordre national du Mérite,</p>
+      <p>Vu le Code de l'environnement, livre IV, titre II relatif à la chasse et notamment les articles L&nbsp;424-2 à L&nbsp;424-6&nbsp;;</p>
+      <p>Vu les articles R.424-1 à R.424-9 du Code de l'environnement fixant les modalités d'ouverture et de clôture de la chasse&nbsp;;</p>
+      <p>Vu le décret du 23 octobre 2024 portant nomination de monsieur Philippe Loos, préfet du Cantal&nbsp;;</p>
+      <p>Vu l'arrêté préfectoral n°&nbsp;2026-112-DDT du 19 juin 2026 relatif à l'exercice de la vénerie du blaireau en période complémentaire pour la campagne 2026-2027&nbsp;;</p>
+      <p>Vu la décision du tribunal administratif de Clermont-Ferrand d'annuler l'arrêté préfectoral du 19 juin 2023 relatif à l'ouverture et à la clôture de la chasse pour la campagne 2023-2024 en tant qu'il autorise l'ouverture d'une période complémentaire de vénerie sous terre du blaireau&nbsp;;</p>
+      <p>Vu les avis des membres de la CDCFS consultés par voie électronique&nbsp;;</p>
+      <p>Considérant les débats en commission départementale de la chasse et de la faune sauvage concernant la période complémentaire de vénerie sous terre du blaireau pour la saison 2026-2027 et l'attente de ce jugement pour statuer sur la légalité de cette période complémentaire&nbsp;;</p>
+      <p>Sur proposition du directeur départemental des territoires&nbsp;;</p>
+      <p><strong>Arrête</strong></p>
+      <p><strong>Article 1<sup>er</sup>&nbsp;:</strong> L'arrêté préfectoral n°&nbsp;2026-112-DDT du 19 juin 2026 relatif à l'exercice de la vénerie du blaireau en période complémentaire pour la campagne 2026-2027 est abrogé.</p>
+      <p><strong>Article 2&nbsp;:</strong> La contestation du présent arrêté est possible, dans le délai de deux mois à compter de sa publication, soit par recours gracieux auprès du préfet, soit par recours hiérarchique auprès du ministre en charge de l'environnement, soit par recours contentieux auprès du Tribunal Administratif de Clermont-Ferrand. Le tribunal administratif peut être également saisi par l'application informatique «&nbsp;Télérecours citoyens&nbsp;» accessible par le site internet www.telerecours.fr.</p>
+      <p><strong>Article 3&nbsp;:</strong> Le secrétaire général de la préfecture du Cantal, les maires des communes du Cantal, le directeur départemental des territoires du Cantal, le commandant du groupement de gendarmerie, le directeur départemental de la police nationale, le directeur de l'agence montagne d'Auvergne de l'Office national des forêts, le chef du service départemental de l'Office français de la biodiversité, les lieutenants de louveterie, les agents assermentés de l'Office français de la biodiversité et de l'Office national des forêts, les gardes champêtres et les gardes particuliers assermentés sont chargés, chacun en ce qui le concerne, de l'exécution du présent arrêté qui sera affiché dans toutes les communes du Cantal et publié au recueil des actes administratifs de la préfecture du Cantal.</p>
+      <p>Fait à Aurillac, le 04/12/2026<br>Le préfet<br>Philippe LOOS</p>
+    en:
+      titre: "Repeal of order No.&nbsp;2026-112-DDT of 19 June 2026 on badger digging during the supplementary period for the 2026-2027 season (1 July 2026 to 30 June 2027)"
+      texte: |
+        <p><strong>Prefect of Cantal – Departmental Directorate of Territories</strong></p>
+        <p><strong>Order No.&nbsp;2026-1823 repealing order No.&nbsp;2026-112-DDT of 19 June 2026 on badger digging during the supplementary period for the 2026-2027 season (1 July 2026 to 30 June 2027)</strong></p>
+        <p>The Prefect of Cantal,<br>Officer of the National Order of Merit,</p>
+        <p>Having regard to the Environmental Code, Book IV, Title II on hunting, in particular Articles L&nbsp;424-2 to L&nbsp;424-6;</p>
+        <p>Having regard to Articles R.424-1 to R.424-9 of the Environmental Code setting the rules for the opening and closing of hunting;</p>
+        <p>Having regard to the decree of 23 October 2024 appointing Mr Philippe Loos as Prefect of Cantal;</p>
+        <p>Having regard to prefectoral order No.&nbsp;2026-112-DDT of 19 June 2026 on badger digging during the supplementary period for the 2026-2027 season;</p>
+        <p>Having regard to the decision of the Administrative Court of Clermont-Ferrand annulling the prefectoral order of 19 June 2023 on the opening and closing of hunting for the 2023-2024 season insofar as it authorises the opening of a supplementary period for badger digging;</p>
+        <p>Having regard to the opinions of the members of the CDCFS (departmental commission for hunting and wildlife) consulted electronically;</p>
+        <p>Considering the discussions in the departmental commission for hunting and wildlife on the supplementary period for badger digging for the 2026-2027 season and the fact that this judgment is awaited in order to rule on the lawfulness of this supplementary period;</p>
+        <p>On the proposal of the Departmental Director of Territories;</p>
+        <p><strong>Orders</strong></p>
+        <p><strong>Article 1:</strong> Prefectoral order No.&nbsp;2026-112-DDT of 19 June 2026 on badger digging during the supplementary period for the 2026-2027 season is repealed.</p>
+        <p><strong>Article 2:</strong> This order may be challenged within two months of its publication, either by an informal appeal to the Prefect, or by a hierarchical appeal to the minister responsible for the environment, or by a legal challenge before the Administrative Court of Clermont-Ferrand. The Administrative Court may also be contacted through the “Télérecours citoyens” application, available on the website www.telerecours.fr.</p>
+        <p><strong>Article 3:</strong> The Secretary General of the Cantal prefecture, the mayors of the municipalities of Cantal, the Departmental Director of Territories of Cantal, the commander of the gendarmerie group, the Departmental Director of the National Police, the director of the Auvergne mountain agency of the National Forests Office, the head of the departmental service of the French Biodiversity Agency, the wildlife control officers, the sworn officers of the French Biodiversity Agency and of the National Forests Office, the rural police officers and the sworn private wardens are each responsible, as far as they are concerned, for implementing this order, which will be posted in all the municipalities of Cantal and published in the collection of administrative acts of the Cantal prefecture.</p>
+        <p>Done at Aurillac, 4 December 2026<br>The Prefect<br>Philippe LOOS</p>
+    nl:
+      titre: "Intrekking van besluit nr.&nbsp;2026-112-DDT van 19 juni 2026 betreffende de ondergrondse jacht op de das in de aanvullende periode voor het seizoen 2026-2027 (1 juli 2026 tot en met 30 juni 2027)"
+      texte: |
+        <p><strong>Prefect van Cantal – Departementale Directie van de Territoria</strong></p>
+        <p><strong>Besluit nr.&nbsp;2026-1823 tot intrekking van besluit nr.&nbsp;2026-112-DDT van 19 juni 2026 betreffende de ondergrondse jacht op de das in de aanvullende periode voor het seizoen 2026-2027 (1 juli 2026 tot en met 30 juni 2027)</strong></p>
+        <p>De prefect van Cantal,<br>Officier in de Nationale Orde van Verdienste,</p>
+        <p>Gelet op het Milieuwetboek, boek IV, titel II betreffende de jacht, en met name de artikelen L&nbsp;424-2 tot L&nbsp;424-6;</p>
+        <p>Gelet op de artikelen R.424-1 tot R.424-9 van het Milieuwetboek tot vaststelling van de regels voor de opening en sluiting van de jacht;</p>
+        <p>Gelet op het decreet van 23 oktober 2024 tot benoeming van de heer Philippe Loos tot prefect van Cantal;</p>
+        <p>Gelet op prefectoraal besluit nr.&nbsp;2026-112-DDT van 19 juni 2026 betreffende de ondergrondse jacht op de das in de aanvullende periode voor het seizoen 2026-2027;</p>
+        <p>Gelet op de beslissing van de administratieve rechtbank van Clermont-Ferrand tot nietigverklaring van het prefectoraal besluit van 19 juni 2023 betreffende de opening en sluiting van de jacht voor het seizoen 2023-2024, voor zover het de opening van een aanvullende periode voor de ondergrondse jacht op de das toestaat;</p>
+        <p>Gelet op de adviezen van de leden van de CDCFS (departementale commissie voor de jacht en de wilde fauna), elektronisch geraadpleegd;</p>
+        <p>Overwegende de besprekingen in de departementale commissie voor de jacht en de wilde fauna over de aanvullende periode voor de ondergrondse jacht op de das voor het seizoen 2026-2027, en het feit dat deze uitspraak wordt afgewacht om te beslissen over de wettigheid van deze aanvullende periode;</p>
+        <p>Op voorstel van de departementale directeur van de territoria;</p>
+        <p><strong>Besluit</strong></p>
+        <p><strong>Artikel 1:</strong> Prefectoraal besluit nr.&nbsp;2026-112-DDT van 19 juni 2026 betreffende de ondergrondse jacht op de das in de aanvullende periode voor het seizoen 2026-2027 wordt ingetrokken.</p>
+        <p><strong>Artikel 2:</strong> Tegen dit besluit kan binnen twee maanden na de bekendmaking ervan bezwaar worden gemaakt: met een willig beroep bij de prefect, met een hiërarchisch beroep bij de minister die bevoegd is voor het milieu, of met een beroep bij de administratieve rechtbank van Clermont-Ferrand. Een beroep bij de administratieve rechtbank kan ook worden ingesteld via de toepassing ‘Télérecours citoyens’ op de website www.telerecours.fr.</p>
+        <p><strong>Artikel 3:</strong> De secretaris-generaal van de prefectuur van Cantal, de burgemeesters van de gemeenten van Cantal, de departementale directeur van de territoria van Cantal, de commandant van de gendarmeriegroep, de departementale directeur van de nationale politie, de directeur van het bergagentschap Auvergne van de Nationale Bosdienst, het hoofd van de departementale dienst van het Franse Bureau voor de Biodiversiteit, de officieren voor wildbeheer, de beëdigde medewerkers van het Franse Bureau voor de Biodiversiteit en van de Nationale Bosdienst, de veldwachters en de beëdigde particuliere bewakers zijn, ieder voor wat hem betreft, belast met de uitvoering van dit besluit, dat in alle gemeenten van Cantal wordt aangeplakt en wordt bekendgemaakt in de verzameling van bestuurshandelingen van de prefectuur van Cantal.</p>
+        <p>Gedaan te Aurillac, 4 december 2026<br>De prefect<br>Philippe LOOS</p>
