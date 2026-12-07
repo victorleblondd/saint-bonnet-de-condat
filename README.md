@@ -49,6 +49,15 @@ GitHub crée alors la Release correspondante (`.github/workflows/publier-version
 Les habitants peuvent ajouter le site à l'écran d'accueil de leur téléphone (icône dans `assets/icones/`,
 réglages dans `manifest.webmanifest`) et recevoir les actualités de la mairie en notification (page `/notifications/`).
 
+- **Encadré « Ajouter à l'écran d'accueil »** (en bas de l'écran, sur toutes les pages) : `_includes/ecran-accueil.html`,
+  textes dans la rubrique `ecran_accueil` de `_data/langues.yml` (trois langues), styles dans `assets/css/site.css`,
+  fonctionnement dans `assets/js/site.js`. Sur Android et sur ordinateur (Chrome, Edge…), il apparaît 4 secondes après
+  que le navigateur a signalé que le site peut être installé, et « Installer » ouvre la fenêtre d'installation du
+  navigateur. Sur iPhone et iPad (Safari), il apparaît après 5 secondes, et « Installer » ouvre les étapes à suivre.
+  Il ne s'affiche jamais quand le site est ouvert depuis l'écran d'accueil. La croix le retire pour de bon
+  (stockage local du navigateur : `sbc-ecran-accueil-ferme`) ; pendant une visite, une fois montré, il reste affiché
+  d'une page à l'autre (stockage de session : `sbc-ecran-accueil-vu`). Tant qu'il est visible, le bas du pied de page
+  est rallongé de sa hauteur, pour que rien ne reste caché dessous.
 - **Envoi automatique** : chaque nouvelle actualité ajoutée dans `_data/infos_alertes.yml` part en notification
   (`.github/workflows/notifications.yml`, programme `outils/notifications/envoyer.mjs`).
   Pour corriger une actualité sans renvoyer de notification, écrire `[sans notification]` dans le message du commit.

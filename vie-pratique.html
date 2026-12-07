@@ -85,13 +85,17 @@ description: "Vie pratique à Saint-Bonnet-de-Condat : eau potable et assainisse
     <div class="panneau">
       <h3>Déchetterie de Condat</h3>
       <dl class="horaires">
-        <div data-jour="1"><dt>Lundi</dt><dd>14&nbsp;h – 17&nbsp;h&nbsp;30</dd></div>
-        <div data-jour="2"><dt>Mardi</dt><dd>14&nbsp;h – 17&nbsp;h&nbsp;30</dd></div>
-        <div data-jour="3"><dt>Mercredi</dt><dd>14&nbsp;h – 17&nbsp;h&nbsp;30</dd></div>
-        <div data-jour="4"><dt>Jeudi</dt><dd>14&nbsp;h – 17&nbsp;h&nbsp;30</dd></div>
-        <div data-jour="5"><dt>Vendredi</dt><dd>13&nbsp;h&nbsp;30 – 17&nbsp;h&nbsp;30</dd></div>
-        <div data-jour="6"><dt>Samedi</dt><dd>9&nbsp;h – 12&nbsp;h</dd></div>
+        <div data-jour="1"><dt>Lundi</dt><dd>14&nbsp;h&nbsp;–&#8288;&nbsp;17&nbsp;h</dd></div>
+        <div data-jour="2"><dt>Mardi</dt><dd>10&nbsp;h&nbsp;–&#8288;&nbsp;12&nbsp;h et 14&nbsp;h&nbsp;–&#8288;&nbsp;18&nbsp;h</dd></div>
+        <div data-jour="3"><dt>Mercredi</dt><dd>10&nbsp;h&nbsp;–&#8288;&nbsp;12&nbsp;h et 14&nbsp;h&nbsp;–&#8288;&nbsp;18&nbsp;h</dd></div>
+        <div data-jour="4"><dt>Jeudi</dt><dd>10&nbsp;h&nbsp;–&#8288;&nbsp;12&nbsp;h et 14&nbsp;h&nbsp;–&#8288;&nbsp;18&nbsp;h</dd></div>
+        <div data-jour="5"><dt>Vendredi</dt><dd>10&nbsp;h&nbsp;–&#8288;&nbsp;12&nbsp;h et 14&nbsp;h&nbsp;–&#8288;&nbsp;18&nbsp;h</dd></div>
+        <div data-jour="6"><dt>Samedi</dt><dd>9&nbsp;h&nbsp;–&#8288;&nbsp;12&nbsp;h</dd></div>
+        <div data-jour="7" class="ferme"><dt>Dimanche</dt><dd>Fermée</dd></div>
       </dl>
+      <div class="coordonnees">
+        <p>{% include icone.html nom="telephone" %}<a href="tel:+33689669382">06 89 66 93 82</a></p>
+      </div>
       <p class="note">Encombrants, végétaux, bois, déchets diffus spécifiques, déchets dangereux, électroménager : vos déchets ont leur place à la déchetterie.</p>
     </div>
     <div class="pile">
@@ -101,7 +105,10 @@ description: "Vie pratique à Saint-Bonnet-de-Condat : eau potable et assainisse
       </div>
       <div class="panneau">
         <h3>Encombrants</h3>
-        <p>Collecte par la commune le dernier vendredi du mois, sur inscription en mairie avant la collecte (<a href="tel:{{ m.telephone_lien }}">{{ m.telephone }}</a>). À partir de janvier 2027, la collecte aura lieu une fois tous les deux mois.</p>
+        <p>La commune ramasse les objets encombrants <strong>tous les deux mois</strong>, sur inscription auprès du secrétariat de mairie (<a href="tel:{{ m.telephone_lien }}">{{ m.telephone }}</a>, les lundis, mardis, jeudis et vendredis, de 9&nbsp;h à 12&nbsp;h). Ils sont déposés devant le domicile le matin du ramassage, qui a lieu à 8&nbsp;h.</p>
+        <p><strong>Dates 2027 :</strong> 26 février, 23 avril, 25 juin, 27 août, 29 octobre et 17 décembre.</p>
+        <p>Ne sont pas ramassés : bois, branches, plâtre et ciment, placo-plâtre, déchets verts et herbe.</p>
+        <p><a class="lien-fleche" href="{{ '/infos-alertes/' | relative_url }}#2026-12-07-ramassage-des-encombrants-reglement-et-calendrier-2027">Règlement et calendrier 2027 des encombrants{% include icone.html nom="fleche" %}</a></p>
       </div>
       <div class="panneau">
         <h3>Point de collecte du cimetière</h3>

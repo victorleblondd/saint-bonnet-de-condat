@@ -514,12 +514,13 @@ time, .chiffre { font-variant-numeric: tabular-nums; }
 .coordonnees p, .coordonnees div { margin: 0; display: flex; gap: 12px; align-items: flex-start; }
 .coordonnees .icone { margin-top: .22em; color: var(--accent); }
 .coordonnees a { font-weight: 600; overflow-wrap: anywhere; }
+dl.horaires + .coordonnees { margin: 14px 0 1rem; }
 
 dl.horaires { margin: 0; display: grid; }
 dl.horaires div { display: flex; justify-content: space-between; gap: 16px; padding: 9px 0; border-bottom: 1px solid var(--ligne); }
 dl.horaires div:last-child { border-bottom: 0; }
 dl.horaires dt { font-weight: 700; }
-dl.horaires dd { margin: 0; font-variant-numeric: tabular-nums; text-align: right; }
+dl.horaires dd { margin: 0; font-variant-numeric: tabular-nums; text-align: right; overflow-wrap: anywhere; }
 dl.horaires .ferme dt, dl.horaires .ferme dd { color: var(--encre-3); font-weight: 400; }
 dl.horaires .aujourdhui { background: var(--accent-pale); margin-inline: -10px; padding-inline: 10px; border-radius: 8px; border-bottom-color: transparent; }
 dl.horaires .aujourdhui.ferme dt, dl.horaires .aujourdhui.ferme dd { color: var(--encre-2); }
@@ -832,11 +833,75 @@ html:not(.js) .js-seulement { display: none !important; }
 .rando-meteo .meteo-jours li { background: var(--surface); }
 @media (max-width: 600px) { .rando-meteo .meteo-jours { grid-template-columns: minmax(0, 1fr); } }
 
+/* ---------- Encadré « Ajouter à l'écran d'accueil » (bas de l'écran, toutes les pages) ---------- */
+/* Affiché par assets/js/site.js ; tant qu'il est visible, le bas du pied de page est rallongé de sa hauteur
+   (--hauteur-ecran-accueil) pour que rien ne reste caché dessous. */
+.ecran-accueil {
+  position: fixed; z-index: 900; left: 50%; bottom: calc(24px + env(safe-area-inset-bottom, 0px));
+  width: calc(100% - 32px); max-width: 480px;
+  display: grid; grid-template-columns: 44px minmax(0, 1fr) auto 44px; align-items: center; gap: 12px;
+  padding: 14px 8px 14px 16px;
+  background: var(--surface); color: var(--encre);
+  border: 1px solid var(--ligne); border-radius: var(--rayon); box-shadow: var(--ombre-forte);
+  transform: translateX(-50%) translateY(calc(100% + 40px)); opacity: 0;
+  transition: transform .4s cubic-bezier(.34, 1.56, .64, 1), opacity .3s;
+}
+.ecran-accueil--visible { transform: translateX(-50%); opacity: 1; }
+.ecran-accueil--immediat { transition: none; }
+.ecran-accueil-icone { width: 44px; height: 44px; border-radius: 10px; }
+.ecran-accueil-texte { margin: 0; line-height: 1.3; }
+.ecran-accueil-texte strong { display: block; font-size: .94rem; }
+.ecran-accueil-texte span { display: block; font-size: .88rem; color: var(--encre-2); }
+.ecran-accueil-installer { font-size: .92rem; padding: .5em 1em; min-height: 44px; justify-content: center; }
+.ecran-accueil-fermer {
+  width: 44px; height: 44px; display: inline-flex; align-items: center; justify-content: center;
+  padding: 0; border: 0; border-radius: 10px; background: none; color: var(--encre-3); cursor: pointer;
+}
+.ecran-accueil-fermer:hover { background: var(--surface-2); color: var(--encre); }
+.ecran-accueil-fermer .icone { width: 22px; height: 22px; }
+/* Téléphone : le texte sur toute la largeur, « Installer » et la croix en dessous */
+@media (max-width: 560px) {
+  .ecran-accueil { row-gap: 8px; padding: 12px 8px 12px 14px; }
+  .ecran-accueil-texte { grid-column: 2 / -1; }
+  .ecran-accueil-installer { grid-column: 2 / 4; grid-row: 2; }
+  .ecran-accueil-fermer { grid-column: 4; grid-row: 2; }
+}
+html.ecran-accueil-ouvert { scroll-padding-bottom: calc(var(--hauteur-ecran-accueil, 90px) + 40px); }
+html.ecran-accueil-ouvert .pied-bas { padding-bottom: calc(var(--hauteur-ecran-accueil, 90px) + 32px + env(safe-area-inset-bottom, 0px)); }
+
+/* Étapes pour iPhone et iPad (fenêtre ouverte par « Installer ») */
+.ecran-accueil-ios {
+  width: 100%; max-width: 520px; max-height: calc(100% - 24px); margin: auto auto 0; overflow: auto;
+  padding: 28px 24px calc(32px + env(safe-area-inset-bottom, 0px));
+  border: 0; border-radius: 20px 20px 0 0; background: var(--surface); color: var(--encre); box-shadow: var(--ombre-forte);
+}
+/* Navigateurs sans <dialog> : la fenêtre reste cachée */
+.ecran-accueil-ios:not([open]) { display: none; }
+.ecran-accueil-ios::backdrop { background: rgba(15, 20, 32, .55); -webkit-backdrop-filter: blur(3px); backdrop-filter: blur(3px); }
+.ecran-accueil-ios-entete { display: flex; align-items: center; gap: 14px; margin-bottom: 22px; }
+.ecran-accueil-ios-entete img { width: 56px; height: 56px; border-radius: 13px; flex: none; }
+.ecran-accueil-ios h2 { font-size: 1.3rem; margin: 0; color: var(--accent); }
+.ecran-accueil-ios h2:focus { outline: none; }
+.ecran-accueil-ios-entete p { margin: 4px 0 0; font-size: .92rem; color: var(--encre-2); line-height: 1.4; }
+.ecran-accueil-ios-etapes { list-style: none; counter-reset: etape; padding: 0; margin: 0 0 24px; display: grid; gap: 14px; }
+.ecran-accueil-ios-etapes li { counter-increment: etape; position: relative; min-height: 26px; margin: 0; padding-left: 38px; line-height: 1.5; }
+.ecran-accueil-ios-etapes li::before {
+  content: counter(etape); position: absolute; left: 0; top: .1em; width: 26px; height: 26px; border-radius: 50%;
+  display: grid; place-items: center; background: var(--accent); color: var(--surface); font-size: .85rem; font-weight: 700; line-height: 1;
+}
+.ecran-accueil-ios-ok { width: 100%; justify-content: center; }
+@media (prefers-reduced-motion: no-preference) {
+  .ecran-accueil-ios[open] { animation: ecran-accueil-monte .35s cubic-bezier(.34, 1.2, .64, 1); }
+}
+@keyframes ecran-accueil-monte { from { transform: translateY(100%); } to { transform: none; } }
+@media (prefers-reduced-motion: reduce) { .ecran-accueil { transition: none; } }
+
 /* ---------- Impression ---------- */
 @media print {
   .bandeau-haut, .suggestion-langue, .navigation, .bouton-menu, .entete-actions, .acces-rapides, .pied-grille, .filtres, .autres-articles,
   .rando-filtres, .statut-filtre, .rando-carte-colonne, .rando-actions button, .rando-meteo, .rando-plus,
-  .carte-commandes, .cm-carte, .cm-aide, .cm-legende, .cm-tableau, .ca-legende { display: none !important; }
+  .carte-commandes, .cm-carte, .cm-aide, .cm-legende, .cm-tableau, .ca-legende, .ecran-accueil, .ecran-accueil-ios { display: none !important; }
+  html.ecran-accueil-ouvert .pied-bas { padding-bottom: 0; }
   .rando-explorateur { display: block; }
   body { background: #fff; color: #000; font-size: 11pt; }
   .entete-page, .heros { background: none !important; color: #000; min-height: 0; padding: 0; }

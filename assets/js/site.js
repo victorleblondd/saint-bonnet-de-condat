@@ -389,4 +389,118 @@
   if (invitation && depuisEcranAccueil && 'PushManager' in window && 'Notification' in window && Notification.permission === 'default') {
     invitation.hidden = false;
   }
+
+  /* ----- Encadré « Ajouter à l'écran d'accueil » (bas de l'écran, _includes/ecran-accueil.html) ----- */
+  /* Android et ordinateur (Chrome, Edge…) : il apparaît 4 s après que le navigateur a signalé que le site peut être
+     installé (événement beforeinstallprompt) ; « Installer » ouvre la fenêtre d'installation du navigateur.
+     iPhone et iPad (Safari) : il apparaît après 5 s ; « Installer » ouvre les étapes à suivre.
+     Jamais quand le site est ouvert depuis l'écran d'accueil. La croix le retire pour de bon (localStorage :
+     sbc-ecran-accueil-ferme). Une fois montré, il reste affiché d'une page à l'autre pendant la visite, sans délai
+     (sessionStorage : sbc-ecran-accueil-vu) ; refusé dans la fenêtre du navigateur, il ne revient qu'à la visite
+     suivante (sessionStorage : sbc-ecran-accueil-masque). */
+  var encadre = document.getElementById('ecran-accueil');
+  var etapesIos = document.getElementById('ecran-accueil-ios');
+  var installation = null;
+  var minuteurEncadre = null;
+  function siteInstalle() {
+    return (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) || window.navigator.standalone === true;
+  }
+  function lireSession(cle) {
+    try { return window.sessionStorage.getItem(cle); } catch (err) { return null; }
+  }
+  function ecrireSession(cle, valeur) {
+    try { window.sessionStorage.setItem(cle, valeur); } catch (err) { /* navigation privée */ }
+  }
+  function encadreRefuse() {
+    return lireStockage('sbc-ecran-accueil-ferme') === '1' || lireSession('sbc-ecran-accueil-masque') === '1';
+  }
+  function ajusterHauteurEncadre() {
+    if (encadre && !encadre.hidden) {
+      document.documentElement.style.setProperty('--hauteur-ecran-accueil', encadre.offsetHeight + 'px');
+    }
+  }
+  function montrerEncadre(delai) {
+    if (!encadre || !encadre.hidden || minuteurEncadre || siteInstalle() || encadreRefuse()) { return; }
+    var dejaVu = lireSession('sbc-ecran-accueil-vu') === '1';
+    minuteurEncadre = setTimeout(function () {
+      minuteurEncadre = null;
+      if (siteInstalle() || encadreRefuse()) { return; }
+      encadre.classList.toggle('ecran-accueil--immediat', dejaVu);
+      encadre.hidden = false;
+      ajusterHauteurEncadre();
+      document.documentElement.classList.add('ecran-accueil-ouvert');
+      void encadre.offsetWidth; /* point de départ de l'animation : l'encadré monte depuis le bas */
+      encadre.classList.add('ecran-accueil--visible');
+      ecrireSession('sbc-ecran-accueil-vu', '1');
+    }, dejaVu ? 0 : delai);
+  }
+  function cacherEncadre(pourDeBon) {
+    if (pourDeBon) { ecrireStockage('sbc-ecran-accueil-ferme', '1'); } else { ecrireSession('sbc-ecran-accueil-masque', '1'); }
+    if (minuteurEncadre) { clearTimeout(minuteurEncadre); minuteurEncadre = null; }
+    if (!encadre || encadre.hidden) { return; }
+    var actif = document.activeElement;
+    var focusDedans = actif && (encadre.contains(actif) || (etapesIos && etapesIos.contains(actif)));
+    var lent = !encadre.classList.contains('ecran-accueil--immediat') &&
+      !(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+    encadre.classList.remove('ecran-accueil--visible');
+    document.documentElement.classList.remove('ecran-accueil-ouvert');
+    setTimeout(function () { encadre.hidden = true; }, lent ? 400 : 0);
+    /* Le focus ne reste pas sur un bouton qui disparaît : il passe au dernier lien du pied de page, juste avant l'encadré */
+    if (focusDedans) {
+      var dernierLien = document.querySelector('.pied-bas li:last-child a');
+      if (dernierLien) { dernierLien.focus({ preventScroll: true }); }
+    }
+  }
+  /* Toujours intercepté : la barre d'installation de Chrome ne s'ajoute pas à l'encadré (ni ne le remplace s'il a été fermé) */
+  window.addEventListener('beforeinstallprompt', function (e) {
+    e.preventDefault();
+    installation = e;
+    montrerEncadre(4000);
+  });
+  window.addEventListener('appinstalled', function () {
+    installation = null;
+    cacherEncadre(true);
+  });
+  if (encadre) {
+    var boutonInstaller = encadre.querySelector('[data-ecran-accueil-installer]');
+    var boutonFermer = encadre.querySelector('[data-ecran-accueil-fermer]');
+    var agent = navigator.userAgent || '';
+    var surIos = /iphone|ipad|ipod/i.test(agent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+    var autreNavigateurIos = /CriOS|FxiOS|EdgiOS|OPiOS|GSA\/|FBAN|FBAV|Instagram|Line\//.test(agent);
+    var fenetrePossible = etapesIos && typeof etapesIos.showModal === 'function';
+    boutonInstaller.addEventListener('click', function () {
+      if (installation) {
+        var demande = installation;
+        installation = null;
+        demande.prompt();
+        demande.userChoice.then(function (choix) {
+          cacherEncadre(!!choix && choix.outcome === 'accepted');
+        }, function () { cacherEncadre(false); });
+      } else if (fenetrePossible) {
+        etapesIos.showModal();
+        var titreEtapes = document.getElementById('ecran-accueil-ios-titre');
+        if (titreEtapes) { titreEtapes.focus(); }
+      }
+    });
+    boutonFermer.addEventListener('click', function () { cacherEncadre(true); });
+    if (fenetrePossible) {
+      var compris = etapesIos.querySelector('[data-ecran-accueil-compris]');
+      if (compris) {
+        compris.addEventListener('click', function () {
+          etapesIos.close();
+          cacherEncadre(true);
+        });
+      }
+      /* Fenêtre fermée avec Échap : l'encadré reste, le focus revient sur « Installer » */
+      etapesIos.addEventListener('close', function () {
+        if (!encadre.hidden && encadre.classList.contains('ecran-accueil--visible')) { boutonInstaller.focus(); }
+      });
+    }
+    if (surIos && !autreNavigateurIos && fenetrePossible) {
+      boutonInstaller.setAttribute('aria-haspopup', 'dialog');
+      montrerEncadre(5000);
+    }
+    if ('ResizeObserver' in window) { new ResizeObserver(ajusterHauteurEncadre).observe(encadre); }
+    else { window.addEventListener('resize', ajusterHauteurEncadre); }
+  }
 })();
