@@ -9,6 +9,7 @@
 # - Un fichier déjà présent dans le site n'est jamais téléchargé une deuxième fois.
 
 # Infos & Alertes : affiches et documents de la mairie
+https://panneau-pocket.s3.gra.perf.cloud.ovh.net/cache/sign_image/303600196b1694a1675e88.94415688-1796641953.jpg/29813f708c3919aec1ab3d3d5c19dee9  documents/infos-alertes/2026-12-07-ramassage-encombrants-2027.pdf
 https://panneau-pocket.s3.gra.perf.cloud.ovh.net/cache/sign_image/20875628946b112630e9aee0.73811824-1796286000.jpg/061e3034ffa4f17271a4b1ea4228af90  documents/infos-alertes/2026-12-03-fermeture-mairie-point-poste.pdf
 https://panneau-pocket.s3.gra.perf.cloud.ovh.net/cache/sign_image/12579248326b094f16600ec1.81038346-1795772182.jpg/b0645a1733867850aab52d8506389937  documents/infos-alertes/2026-11-27-france-services-decembre.pdf
 https://panneau-pocket.s3.gra.perf.cloud.ovh.net/cache/sign_image/15496763026b094db090a600.96048212-1795771824.jpg/a6241c6d52f79f2f7aabbc834c403baf  documents/infos-alertes/2026-11-27-decorations-de-noel.pdf
