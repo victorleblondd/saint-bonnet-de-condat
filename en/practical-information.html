@@ -86,13 +86,17 @@ description: "Practical information in Saint-Bonnet-de-Condat: drinking water an
     <div class="panneau">
       <h3>Condat recycling centre</h3>
       <dl class="horaires">
-        <div data-jour="1"><dt>Monday</dt><dd>14:00 – 17:30</dd></div>
-        <div data-jour="2"><dt>Tuesday</dt><dd>14:00 – 17:30</dd></div>
-        <div data-jour="3"><dt>Wednesday</dt><dd>14:00 – 17:30</dd></div>
-        <div data-jour="4"><dt>Thursday</dt><dd>14:00 – 17:30</dd></div>
-        <div data-jour="5"><dt>Friday</dt><dd>13:30 – 17:30</dd></div>
-        <div data-jour="6"><dt>Saturday</dt><dd>9:00 – 12:00</dd></div>
+        <div data-jour="1"><dt>Monday</dt><dd>14:00&nbsp;–&#8288;&nbsp;17:00</dd></div>
+        <div data-jour="2"><dt>Tuesday</dt><dd>10:00&nbsp;–&#8288;&nbsp;12:00 and 14:00&nbsp;–&#8288;&nbsp;18:00</dd></div>
+        <div data-jour="3"><dt>Wednesday</dt><dd>10:00&nbsp;–&#8288;&nbsp;12:00 and 14:00&nbsp;–&#8288;&nbsp;18:00</dd></div>
+        <div data-jour="4"><dt>Thursday</dt><dd>10:00&nbsp;–&#8288;&nbsp;12:00 and 14:00&nbsp;–&#8288;&nbsp;18:00</dd></div>
+        <div data-jour="5"><dt>Friday</dt><dd>10:00&nbsp;–&#8288;&nbsp;12:00 and 14:00&nbsp;–&#8288;&nbsp;18:00</dd></div>
+        <div data-jour="6"><dt>Saturday</dt><dd>9:00&nbsp;–&#8288;&nbsp;12:00</dd></div>
+        <div data-jour="7" class="ferme"><dt>Sunday</dt><dd>Closed</dd></div>
       </dl>
+      <div class="coordonnees">
+        <p>{% include icone.html nom="telephone" %}<a href="tel:+33689669382">06 89 66 93 82</a></p>
+      </div>
       <p class="note">Bulky items, garden waste, wood, specific household hazardous waste, hazardous waste, household appliances: your waste belongs at the recycling centre.</p>
     </div>
     <div class="pile">
@@ -102,7 +106,10 @@ description: "Practical information in Saint-Bonnet-de-Condat: drinking water an
       </div>
       <div class="panneau">
         <h3>Bulky waste</h3>
-        <p>Collected by the municipality on the last Friday of the month, if you register at the town hall before the collection (<a href="tel:{{ m.telephone_lien }}">{{ m.telephone }}</a>). From January 2027, the collection will take place once every two months.</p>
+        <p>The municipality collects bulky items <strong>every two months</strong>, if you register with the town hall office (<a href="tel:{{ m.telephone_lien }}">{{ m.telephone }}</a>, on Mondays, Tuesdays, Thursdays and Fridays, from 9:00 to 12:00). Put them out in front of your home on the morning of the collection, which starts at 8:00.</p>
+        <p><strong>2027 dates:</strong> 26 February, 23 April, 25 June, 27 August, 29 October and 17 December.</p>
+        <p>Not collected: wood, branches, plaster and cement, plasterboard, green waste and grass.</p>
+        <p><a class="lien-fleche" href="{{ '/en/news-and-alerts/' | relative_url }}#2026-12-07-ramassage-des-encombrants-reglement-et-calendrier-2027">2027 bulky waste rules and calendar{% include icone.html nom="fleche" %}</a></p>
       </div>
       <div class="panneau">
         <h3>Cemetery collection point</h3>
