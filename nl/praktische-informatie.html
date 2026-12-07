@@ -86,13 +86,17 @@ description: "Praktische informatie in Saint-Bonnet-de-Condat: drinkwater en rio
     <div class="panneau">
       <h3>Milieustraat van Condat</h3>
       <dl class="horaires">
-        <div data-jour="1"><dt>Maandag</dt><dd>14.00 – 17.30 uur</dd></div>
-        <div data-jour="2"><dt>Dinsdag</dt><dd>14.00 – 17.30 uur</dd></div>
-        <div data-jour="3"><dt>Woensdag</dt><dd>14.00 – 17.30 uur</dd></div>
-        <div data-jour="4"><dt>Donderdag</dt><dd>14.00 – 17.30 uur</dd></div>
-        <div data-jour="5"><dt>Vrijdag</dt><dd>13.30 – 17.30 uur</dd></div>
-        <div data-jour="6"><dt>Zaterdag</dt><dd>9.00 – 12.00 uur</dd></div>
+        <div data-jour="1"><dt>Maandag</dt><dd>14.00&nbsp;–&#8288;&nbsp;17.00&nbsp;uur</dd></div>
+        <div data-jour="2"><dt>Dinsdag</dt><dd>10.00&nbsp;–&#8288;&nbsp;12.00&nbsp;uur en 14.00&nbsp;–&#8288;&nbsp;18.00&nbsp;uur</dd></div>
+        <div data-jour="3"><dt>Woensdag</dt><dd>10.00&nbsp;–&#8288;&nbsp;12.00&nbsp;uur en 14.00&nbsp;–&#8288;&nbsp;18.00&nbsp;uur</dd></div>
+        <div data-jour="4"><dt>Donderdag</dt><dd>10.00&nbsp;–&#8288;&nbsp;12.00&nbsp;uur en 14.00&nbsp;–&#8288;&nbsp;18.00&nbsp;uur</dd></div>
+        <div data-jour="5"><dt>Vrijdag</dt><dd>10.00&nbsp;–&#8288;&nbsp;12.00&nbsp;uur en 14.00&nbsp;–&#8288;&nbsp;18.00&nbsp;uur</dd></div>
+        <div data-jour="6"><dt>Zaterdag</dt><dd>9.00&nbsp;–&#8288;&nbsp;12.00&nbsp;uur</dd></div>
+        <div data-jour="7" class="ferme"><dt>Zondag</dt><dd>Gesloten</dd></div>
       </dl>
+      <div class="coordonnees">
+        <p>{% include icone.html nom="telephone" %}<a href="tel:+33689669382">06 89 66 93 82</a></p>
+      </div>
       <p class="note">Grofvuil, groenafval, hout, specifiek huishoudelijk gevaarlijk afval, gevaarlijk afval, huishoudtoestellen: uw afval hoort in de milieustraat.</p>
     </div>
     <div class="pile">
@@ -102,7 +106,10 @@ description: "Praktische informatie in Saint-Bonnet-de-Condat: drinkwater en rio
       </div>
       <div class="panneau">
         <h3>Grofvuil</h3>
-        <p>De gemeente zamelt het in op de laatste vrijdag van de maand, als u zich vooraf aanmeldt bij het gemeentehuis (<a href="tel:{{ m.telephone_lien }}">{{ m.telephone }}</a>). Vanaf januari 2027 vindt de inzameling eens per twee maanden plaats.</p>
+        <p>De gemeente haalt <strong>om de twee maanden</strong> grofvuil op, als u zich vooraf inschrijft bij het secretariaat van het gemeentehuis (<a href="tel:{{ m.telephone_lien }}">{{ m.telephone }}</a>, op maandag, dinsdag, donderdag en vrijdag, van 9.00 tot 12.00 uur). Zet het op de ochtend van de ophaalronde voor uw woning; de ronde begint om 8.00 uur.</p>
+        <p><strong>Data 2027:</strong> 26 februari, 23 april, 25 juni, 27 augustus, 29 oktober en 17 december.</p>
+        <p>Niet opgehaald: hout, takken, gips en cement, gipsplaten, groenafval en gras.</p>
+        <p><a class="lien-fleche" href="{{ '/nl/nieuws-en-waarschuwingen/' | relative_url }}#2026-12-07-ramassage-des-encombrants-reglement-et-calendrier-2027">Reglement en kalender 2027 voor grofvuil{% include icone.html nom="fleche" %}</a></p>
       </div>
       <div class="panneau">
         <h3>Inzamelpunt bij de begraafplaats</h3>
