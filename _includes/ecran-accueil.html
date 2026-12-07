@@ -1,0 +1,29 @@
+{%- comment -%}
+  Encadré « Ajouter à l'écran d'accueil », en bas de l'écran (toutes les pages).
+  Caché par défaut : assets/js/site.js l'affiche quand le navigateur permet d'installer le site
+  (Android, ordinateur) ou sur iPhone et iPad (le bouton ouvre alors les étapes ci-dessous).
+  Textes : rubrique « ecran_accueil » de _data/langues.yml.
+{%- endcomment -%}
+{%- assign langue = page.lang | default: "fr" -%}
+{%- assign e = site.data.langues[langue].ecran_accueil -%}
+<aside class="ecran-accueil" id="ecran-accueil" aria-label="{{ e.region }}" hidden>
+  <img class="ecran-accueil-icone" src="{{ '/assets/icones/icone-192.png' | relative_url }}" alt="" width="44" height="44">
+  <p class="ecran-accueil-texte"><strong>{{ site.title }}</strong> <span>{{ e.texte }}</span></p>
+  <button type="button" class="bouton ecran-accueil-installer" data-ecran-accueil-installer>{{ e.installer }}</button>
+  <button type="button" class="ecran-accueil-fermer" data-ecran-accueil-fermer>{% include icone.html nom="fermer" %}<span class="visuellement-cache">{{ e.fermer }}</span></button>
+</aside>
+<dialog class="ecran-accueil-ios" id="ecran-accueil-ios" aria-labelledby="ecran-accueil-ios-titre">
+  <div class="ecran-accueil-ios-entete">
+    <img src="{{ '/assets/icones/apple-touch-icon.png' | relative_url }}" alt="" width="56" height="56">
+    <div>
+      <h2 id="ecran-accueil-ios-titre" tabindex="-1">{{ e.ios_titre }}</h2>
+      <p>{{ e.ios_sous_titre }}</p>
+    </div>
+  </div>
+  <ol class="ecran-accueil-ios-etapes" role="list">
+    {%- for etape in e.ios_etapes %}
+    <li>{{ etape }}</li>
+    {%- endfor %}
+  </ol>
+  <button type="button" class="bouton ecran-accueil-ios-ok" data-ecran-accueil-compris>{{ e.ios_compris }}</button>
+</dialog>
