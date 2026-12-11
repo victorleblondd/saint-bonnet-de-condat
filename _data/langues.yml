@@ -110,7 +110,7 @@ fr:
     alerte_prefixe: "Alerte : "
     lire_alerte: "Lire l'alerte"
     bienvenue: "Bienvenue à"
-    intro: "Un village de 113 habitants dans la vallée de la Santoire, à la croisée du Cézallier et des monts du Cantal."
+    intro: "Un village de 96 habitants dans la vallée de la Santoire, à la croisée du Cézallier et des monts du Cantal."
     photos_groupe: "Photos de l'accueil"
     photos: ["Photo 1 sur 4 : la mairie", "Photo 2 sur 4 : le camping La Santoire", "Photo 3 sur 4 : le village sous la neige", "Photo 4 sur 4 : coucher de soleil"]
     acces_label: "Accès rapides de l'accueil"
@@ -519,7 +519,7 @@ en:
     alerte_prefixe: "Alert: "
     lire_alerte: "Read the alert"
     bienvenue: "Welcome to"
-    intro: "A village of 113 inhabitants in the Santoire valley, where the Cézallier meets the Cantal mountains."
+    intro: "A village of 96 inhabitants in the Santoire valley, where the Cézallier meets the Cantal mountains."
     photos_groupe: "Home page photos"
     photos: ["Photo 1 of 4: the town hall", "Photo 2 of 4: the La Santoire campsite", "Photo 3 of 4: the village under snow", "Photo 4 of 4: sunset"]
     acces_label: "Home page quick links"
@@ -920,7 +920,7 @@ nl:
     alerte_prefixe: "Waarschuwing: "
     lire_alerte: "Waarschuwing lezen"
     bienvenue: "Welkom in"
-    intro: "Een dorp met 113 inwoners in het dal van de Santoire, waar de Cézallier en de Monts du Cantal samenkomen."
+    intro: "Een dorp met 96 inwoners in het dal van de Santoire, waar de Cézallier en de Monts du Cantal samenkomen."
     photos_groupe: "Foto's van de startpagina"
     photos: ["Foto 1 van 4: het gemeentehuis", "Foto 2 van 4: camping La Santoire", "Foto 3 van 4: het dorp in de sneeuw", "Foto 4 van 4: zonsondergang"]
     acces_label: "Snel naar, op de startpagina"

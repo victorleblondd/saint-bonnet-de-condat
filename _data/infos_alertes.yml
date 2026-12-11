@@ -38,6 +38,177 @@
 #  Les actualités sans PDF affichent ce texte.
 # =====================================================================
 
+- date: "2026-12-11"
+  type: info
+  theme: vie
+  titre: "Recensement de la population 2026 : les nouveaux chiffres de la commune"
+  resume: "À la suite du recensement de 2026, l'INSEE a communiqué les chiffres de la commune, en vigueur au 1er janvier 2027 : 96 habitants (population municipale), 8 personnes comptées à part, 104 au total."
+  pdf: "2026-12-11-recensement-population.pdf"
+  texte: |
+    <p><strong>Recensement de la population – Saint-Bonnet-de-Condat</strong></p>
+    <p>À la suite du recensement réalisé en janvier et février 2026, l'INSEE nous a communiqué les nouveaux chiffres de la population de notre commune.</p>
+    <p>Les chiffres de référence, qui entreront en vigueur au 1<sup>er</sup> janvier 2027 après publication du décret officiel, sont les suivants&nbsp;:</p>
+    <ul>
+      <li>population municipale&nbsp;: 96&nbsp;habitants&nbsp;;</li>
+      <li>population comptée à part&nbsp;: 8&nbsp;personnes&nbsp;;</li>
+      <li>population totale&nbsp;: 104&nbsp;habitants.</li>
+    </ul>
+    <p>Lors du recensement de 2026, 87&nbsp;habitants ont été recensés. Les chiffres de référence sont, quant à eux, calculés par l'INSEE au 1<sup>er</sup> janvier 2025, selon une méthode commune à l'ensemble des communes françaises.</p>
+    <p>Nous remercions l'ensemble des Saint-Bonnetoux pour leur participation à ce recensement.</p>
+  en:
+    titre: "2026 population census: the municipality's new figures"
+    resume: "Following the 2026 census, INSEE has sent the municipality's figures, in force from 1 January 2027: 96 inhabitants (municipal population), 8 people counted separately, 104 in total."
+    texte: |
+      <p><strong>Population census – Saint-Bonnet-de-Condat</strong></p>
+      <p>Following the census carried out in January and February 2026, INSEE, the French national statistics institute, has sent us the new population figures for our municipality.</p>
+      <p>The reference figures, which will come into force on 1 January 2027 once the official decree has been published, are as follows:</p>
+      <ul>
+        <li>municipal population: 96 inhabitants;</li>
+        <li>population counted separately: 8 people;</li>
+        <li>total population: 104 inhabitants.</li>
+      </ul>
+      <p>During the 2026 census, 87 inhabitants were counted. The reference figures, for their part, are calculated by INSEE as at 1 January 2025, using a method common to all French municipalities.</p>
+      <p>We thank all the residents of Saint-Bonnet-de-Condat (the <span lang="fr">Saint-Bonnetoux</span>) for taking part in this census.</p>
+  nl:
+    titre: "Volkstelling 2026: de nieuwe bevolkingscijfers van de gemeente"
+    resume: "Na de volkstelling van 2026 heeft het INSEE de cijfers van de gemeente meegedeeld, die op 1 januari 2027 ingaan: 96 inwoners (gemeentelijke bevolking), 8 apart getelde personen, 104 in totaal."
+    texte: |
+      <p><strong>Volkstelling – Saint-Bonnet-de-Condat</strong></p>
+      <p>Na de volkstelling van januari en februari 2026 heeft het INSEE, het Franse nationale instituut voor de statistiek, ons de nieuwe bevolkingscijfers van onze gemeente meegedeeld.</p>
+      <p>De referentiecijfers, die op 1 januari 2027 in werking treden na de publicatie van het officiële decreet, zijn:</p>
+      <ul>
+        <li>gemeentelijke bevolking: 96 inwoners;</li>
+        <li>apart getelde bevolking: 8 personen;</li>
+        <li>totale bevolking: 104 inwoners.</li>
+      </ul>
+      <p>Bij de volkstelling van 2026 werden 87 inwoners geteld. De referentiecijfers worden door het INSEE berekend op 1 januari 2025, volgens een methode die voor alle Franse gemeenten dezelfde is.</p>
+      <p>Wij danken alle inwoners van Saint-Bonnet-de-Condat (de <span lang="fr">Saint-Bonnetoux</span>) voor hun deelname aan deze volkstelling.</p>
+
+- date: "2026-12-11"
+  type: info
+  theme: vie
+  titre: "La commune recrute un agent technique polyvalent à mi-temps"
+  resume: "La commune recherche un agent technique polyvalent (H/F) à mi-temps, à compter de janvier 2027. Candidatures à transmettre à la mairie (mairie.stbonnetdecondat@orange.fr)."
+  pdf: "2026-12-11-la-commune-recrute.pdf"
+  texte: |
+    <p><strong>La commune recrute&nbsp;!</strong></p>
+    <p>La commune de Saint-Bonnet-de-Condat recherche un agent technique polyvalent (H/F) à mi-temps, à compter de janvier 2027, pour renforcer son équipe technique.</p>
+    <ul>
+      <li>Travail en collaboration avec l'agent technique déjà en poste.</li>
+      <li>Missions variées d'entretien et de travaux communaux.</li>
+      <li>Horaires de travail modulables.</li>
+      <li>Permis poids lourd et CACES appréciés, mais non obligatoires.</li>
+    </ul>
+    <p>Vous êtes motivé, sérieux, autonome et polyvalent&nbsp;? N'hésitez pas à nous transmettre votre candidature&nbsp;!</p>
+    <p><a href="mailto:mairie.stbonnetdecondat@orange.fr">mairie.stbonnetdecondat@<wbr>orange.fr</a></p>
+    <p>Merci de partager cette annonce autour de vous&nbsp;!</p>
+    <p><strong>Commune de Saint-Bonnet-de-Condat – Recherche de personnel</strong></p>
+    <p><strong>Agent technique</strong>, poste à mi-temps, à pourvoir à partir de janvier 2027.</p>
+    <p>Profil / missions&nbsp;:</p>
+    <ul>
+      <li>missions polyvalentes&nbsp;;</li>
+      <li>travaux et entretien divers au service de la commune&nbsp;;</li>
+      <li>autonomie, sérieux et sens pratique&nbsp;;</li>
+      <li>permis poids lourd et CACES appréciés, mais non obligatoires.</li>
+    </ul>
+    <p>Candidatures à transmettre à la mairie&nbsp;: <a href="mailto:mairie.stbonnetdecondat@orange.fr">mairie.stbonnetdecondat@<wbr>orange.fr</a></p>
+  en:
+    titre: "The municipality is recruiting a half-time general maintenance worker"
+    resume: "The municipality is looking for a general maintenance worker (M/F) for a half-time post from January 2027. Applications should be sent to the town hall (mairie.stbonnetdecondat@orange.fr)."
+    texte: |
+      <p><strong>The municipality is recruiting!</strong></p>
+      <p>The municipality of Saint-Bonnet-de-Condat is looking for a general maintenance worker (M/F) for a half-time post, starting in January 2027, to strengthen its technical team.</p>
+      <ul>
+        <li>Working alongside the maintenance worker already in post.</li>
+        <li>A variety of maintenance tasks and municipal works.</li>
+        <li>Flexible working hours.</li>
+        <li>An HGV licence and <span lang="fr">CACES</span> machinery certificates are an advantage, but not required.</li>
+      </ul>
+      <p>Are you motivated, reliable, independent and versatile? Feel free to send us your application!</p>
+      <p><a href="mailto:mairie.stbonnetdecondat@orange.fr">mairie.stbonnetdecondat@<wbr>orange.fr</a></p>
+      <p>Please share this advert with the people around you!</p>
+      <p><strong>Municipality of Saint-Bonnet-de-Condat – Job vacancy</strong></p>
+      <p><strong>Maintenance worker</strong>, half-time post, to be filled from January 2027.</p>
+      <p>Profile / tasks:</p>
+      <ul>
+        <li>a variety of tasks;</li>
+        <li>various works and maintenance for the municipality;</li>
+        <li>independence, reliability and practical sense;</li>
+        <li>an HGV licence and <span lang="fr">CACES</span> machinery certificates are an advantage, but not required.</li>
+      </ul>
+      <p>Applications should be sent to the town hall: <a href="mailto:mairie.stbonnetdecondat@orange.fr">mairie.stbonnetdecondat@<wbr>orange.fr</a></p>
+  nl:
+    titre: "De gemeente zoekt een allround technisch medewerker voor een halve baan"
+    resume: "De gemeente zoekt vanaf januari 2027 een allround technisch medewerker (m/v) voor een halve baan. Sollicitaties kunt u naar het gemeentehuis sturen (mairie.stbonnetdecondat@orange.fr)."
+    texte: |
+      <p><strong>De gemeente zoekt personeel!</strong></p>
+      <p>De gemeente Saint-Bonnet-de-Condat zoekt vanaf januari 2027 een allround technisch medewerker (m/v) voor een halve baan, ter versterking van haar technische team.</p>
+      <ul>
+        <li>Samenwerking met de technisch medewerker die al in dienst is.</li>
+        <li>Gevarieerde onderhoudstaken en gemeentewerken.</li>
+        <li>Flexibele werktijden.</li>
+        <li>Een rijbewijs C (vrachtwagen) en <span lang="fr">CACES</span>-certificaten voor het bedienen van machines zijn een pluspunt, maar niet verplicht.</li>
+      </ul>
+      <p>Bent u gemotiveerd, betrouwbaar, zelfstandig en veelzijdig? Stuur ons gerust uw sollicitatie!</p>
+      <p><a href="mailto:mairie.stbonnetdecondat@orange.fr">mairie.stbonnetdecondat@<wbr>orange.fr</a></p>
+      <p>Deel deze vacature gerust met de mensen om u heen!</p>
+      <p><strong>Gemeente Saint-Bonnet-de-Condat – Vacature</strong></p>
+      <p><strong>Technisch medewerker</strong>, halve baan, in te vullen vanaf januari 2027.</p>
+      <p>Profiel / taken:</p>
+      <ul>
+        <li>veelzijdige taken;</li>
+        <li>diverse werkzaamheden en onderhoud ten dienste van de gemeente;</li>
+        <li>zelfstandigheid, betrouwbaarheid en praktische zin;</li>
+        <li>een rijbewijs C (vrachtwagen) en <span lang="fr">CACES</span>-certificaten voor het bedienen van machines zijn een pluspunt, maar niet verplicht.</li>
+      </ul>
+      <p>Sollicitaties kunt u naar het gemeentehuis sturen: <a href="mailto:mairie.stbonnetdecondat@orange.fr">mairie.stbonnetdecondat@<wbr>orange.fr</a></p>
+
+- date: "2026-12-11"
+  type: info
+  theme: vie
+  titre: "Train touristique Gentiane Express : vacances de Noël 2026"
+  resume: "Les trains du Père Noël des 19 et 20 décembre sont complets. Des places restent disponibles pour les trains des vacances des 23 et 30 décembre, au départ de la gare de Riom-ès-Montagnes à 14 h 30."
+  pdf: "2026-12-11-gentiane-express-vacances-de-noel.pdf"
+  texte: |
+    <p>Complet les 19 et 20 décembre. Places disponibles aux autres dates.</p>
+    <p><strong>Train touristique Gentiane Express® – Vacances de Noël 2026</strong></p>
+    <p>Association Chemins de fer de la Haute-Auvergne, ligne Riom-ès-Montagnes – Lugarde. Départ à 14&nbsp;h&nbsp;30, gare de Riom-ès-Montagnes.</p>
+    <ul>
+      <li>19 décembre 2026, de 14&nbsp;h&nbsp;30 à 17&nbsp;h&nbsp;15&nbsp;: <strong>train du Père Noël</strong> (Père Noël, goûter, tombola, concours de dessins), complet&nbsp;;</li>
+      <li>20 décembre 2026, de 14&nbsp;h&nbsp;30 à 17&nbsp;h&nbsp;15&nbsp;: <strong>train du Père Noël</strong> (Père Noël, goûter, tombola, concours de dessins), complet&nbsp;;</li>
+      <li>23 décembre 2026, de 14&nbsp;h&nbsp;30 à 17&nbsp;h&nbsp;15&nbsp;: <strong>train des vacances</strong> (balade habituelle, autorail décoré)&nbsp;;</li>
+      <li>30 décembre 2026, de 14&nbsp;h&nbsp;30 à 17&nbsp;h&nbsp;15&nbsp;: <strong>train des vacances</strong> (balade habituelle, autorail décoré).</li>
+    </ul>
+    <p>Renseignements et réservations&nbsp;: <a href="tel:+33471780737">04&nbsp;71&nbsp;78&nbsp;07&nbsp;37</a> – <a href="tel:+33587511206">05&nbsp;87&nbsp;51&nbsp;12&nbsp;06</a> – <a href="https://www.gentiane-express.com/" rel="noopener">www.gentiane-express.com</a></p>
+  en:
+    titre: "Gentiane Express tourist train: Christmas holidays 2026"
+    resume: "The Father Christmas trains on 19 and 20 December are fully booked. Seats are still available on the holiday trains on 23 and 30 December, departing from Riom-ès-Montagnes station at 14:30."
+    texte: |
+      <p>Fully booked on 19 and 20 December. Seats available on the other dates.</p>
+      <p><strong>Gentiane Express® tourist train – Christmas holidays 2026</strong></p>
+      <p><span lang="fr">Chemins de fer de la Haute-Auvergne</span> association, Riom-ès-Montagnes – Lugarde line. Departure at 14:30 from Riom-ès-Montagnes station.</p>
+      <ul>
+        <li>19 December 2026, 14:30 to 17:15: <strong>Father Christmas train</strong> (Father Christmas, snack, raffle, drawing competition), fully booked;</li>
+        <li>20 December 2026, 14:30 to 17:15: <strong>Father Christmas train</strong> (Father Christmas, snack, raffle, drawing competition), fully booked;</li>
+        <li>23 December 2026, 14:30 to 17:15: <strong>holiday train</strong> (the usual ride, decorated railcar);</li>
+        <li>30 December 2026, 14:30 to 17:15: <strong>holiday train</strong> (the usual ride, decorated railcar).</li>
+      </ul>
+      <p>Information and bookings: <a href="tel:+33471780737">04&nbsp;71&nbsp;78&nbsp;07&nbsp;37</a> – <a href="tel:+33587511206">05&nbsp;87&nbsp;51&nbsp;12&nbsp;06</a> – <a href="https://www.gentiane-express.com/" rel="noopener" hreflang="fr">www.gentiane-express.com</a> (in French)</p>
+  nl:
+    titre: "Toeristische trein Gentiane Express: kerstvakantie 2026"
+    resume: "De kerstmantreinen van 19 en 20 december zijn volgeboekt. Voor de vakantietreinen van 23 en 30 december zijn nog plaatsen vrij, met vertrek om 14.30 uur vanaf het station van Riom-ès-Montagnes."
+    texte: |
+      <p>Volgeboekt op 19 en 20 december. Op de andere data zijn nog plaatsen vrij.</p>
+      <p><strong>Toeristische trein Gentiane Express® – Kerstvakantie 2026</strong></p>
+      <p>Vereniging <span lang="fr">Chemins de fer de la Haute-Auvergne</span>, lijn Riom-ès-Montagnes – Lugarde. Vertrek om 14.30&nbsp;uur vanaf het station van Riom-ès-Montagnes.</p>
+      <ul>
+        <li>19 december 2026, van 14.30 tot 17.15&nbsp;uur: <strong>kerstmantrein</strong> (de kerstman, een hapje en een drankje, een tombola, een tekenwedstrijd), volgeboekt;</li>
+        <li>20 december 2026, van 14.30 tot 17.15&nbsp;uur: <strong>kerstmantrein</strong> (de kerstman, een hapje en een drankje, een tombola, een tekenwedstrijd), volgeboekt;</li>
+        <li>23 december 2026, van 14.30 tot 17.15&nbsp;uur: <strong>vakantietrein</strong> (de gebruikelijke rit, versierd motorrijtuig);</li>
+        <li>30 december 2026, van 14.30 tot 17.15&nbsp;uur: <strong>vakantietrein</strong> (de gebruikelijke rit, versierd motorrijtuig).</li>
+      </ul>
+      <p>Informatie en reserveringen: <a href="tel:+33471780737">04&nbsp;71&nbsp;78&nbsp;07&nbsp;37</a> – <a href="tel:+33587511206">05&nbsp;87&nbsp;51&nbsp;12&nbsp;06</a> – <a href="https://www.gentiane-express.com/" rel="noopener" hreflang="fr">www.gentiane-express.com</a> (in het Frans)</p>
+
 - date: "2026-12-07"
   type: info
   theme: vie
