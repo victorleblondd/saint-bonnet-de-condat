@@ -12,6 +12,22 @@
   } catch (err) { /* textes français par défaut */ }
   function texte(cle, defaut) { return TEXTES[cle] || defaut; }
 
+  /* ----- « Ajouter à mon calendrier » : les dates passées (heure de Paris) disparaissent, et tout le bloc
+     quand il n'en reste plus. Le site est construit à l'avance : cela évite de proposer une date déjà passée. ----- */
+  var datesCalendrier = document.querySelectorAll('[data-calendrier-fin]');
+  if (datesCalendrier.length) {
+    try {
+      var parties = {};
+      new Intl.DateTimeFormat('fr-FR', { timeZone: 'Europe/Paris', year: 'numeric', month: '2-digit', day: '2-digit',
+        hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).formatToParts(new Date())
+        .forEach(function (p) { parties[p.type] = p.value; });
+      var maintenant = parties.year + '-' + parties.month + '-' + parties.day + ' ' + parties.hour + ':' + parties.minute;
+      Array.prototype.forEach.call(datesCalendrier, function (el) {
+        if (el.getAttribute('data-calendrier-fin') < maintenant) { el.hidden = true; }
+      });
+    } catch (err) { /* navigateur ancien : tout reste affiché */ }
+  }
+
   /* ----- Menu principal sur mobile ----- */
   var bouton = document.querySelector('.bouton-menu');
   var menu = document.getElementById('menu-principal');
