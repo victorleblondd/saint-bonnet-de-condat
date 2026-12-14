@@ -27,6 +27,21 @@ Une alerte récente s'affiche aussi en bandeau rouge sur l'accueil pendant 3 jou
 GitHub télécharge le fichier, convertit une image en PDF A4 et l'ajoute au site
 (`.github/workflows/recuperer-fichiers.yml`).
 
+### Ajouter à mon calendrier
+
+Pour une actualité qui annonce des dates (ramassage, manifestation…), ajouter dans l'actualité une rubrique
+`calendrier` (modèle en tête de `_data/infos_alertes.yml`) : le titre des dates dans l'agenda, un lieu et une
+description facultatifs, puis une ligne `- debut: "AAAA-MM-JJ HH:MM"` par date (heure de Paris ; `fin` facultative),
+avec les traductions `en:` et `nl:`. L'actualité affiche alors le bouton « Ajouter à mon calendrier » : un fichier
+`.ics` avec toutes les dates (agenda de l'iPhone, d'Android, d'Outlook…) et un lien Google Agenda par date. Le bouton
+disparaît quand les dates sont passées (une date passée disparaît aussi de la liste).
+
+Le fichier `.ics` : trois petites pages dans `documents/infos-alertes/` (français, anglais, néerlandais), à copier sur
+celles du ramassage des encombrants (`2026-12-07-ramassage-encombrants-2027.ics`, `-en.ics` et `-nl.ics`) en changeant
+`calendrier_de`, l'ancre de l'actualité (sa date et son titre français, par exemple
+`2026-12-07-ramassage-des-encombrants-reglement-et-calendrier-2027`). Sans ces pages, seuls les liens Google Agenda
+s'affichent. Le contenu du fichier vient de `_includes/calendrier.ics` (lignes terminées par CRLF).
+
 ## Ajouter un document à l'affichage légal
 
 1. Déposer le PDF dans le dossier `documents/affichage-legal/`, nommé `AAAA-MM-JJ-sujet-court.pdf`.
