@@ -3,6 +3,7 @@
   Paramètres : item (une entrée de _data/infos_alertes.yml), compact=true (page d'accueil)
   Sur les pages anglaises et néerlandaises : la traduction de l'actualité (rubriques en: et nl:) si elle existe,
   sinon le texte français, signalé « En français » et marqué lang="fr". L'ancre est la même dans les trois langues.
+  Une actualité avec une rubrique « calendrier » (dates à venir) affiche « Ajouter à mon calendrier » (avis-calendrier.html).
 {%- endcomment -%}
 {%- assign it = include.item -%}
 {%- assign langue = page.lang | default: "fr" -%}
@@ -43,6 +44,9 @@
   {% if resume %}<p class="avis-resume"{% if vf %} lang="fr"{% endif %}>{{ resume }}</p>{% endif %}
   {%- if it.pdf %}
   <p class="avis-actions"><a class="bouton bouton--pdf" href="{{ lien_pdf }}" target="_blank" rel="noopener">{% include icone.html nom="document" %}{{ t.ouvrir_pdf }}<span class="visuellement-cache">{{ t.pdf_avant_titre }}{{ titre_html }}{{ t.pdf_apres_titre }}</span></a></p>
+  {%- endif %}
+  {%- if it.calendrier.dates %}
+  {% include avis-calendrier.html item=it ancre=ancre %}
   {%- endif %}
   {%- if texte %}{% unless include.compact %}
   <details class="avis-texte">

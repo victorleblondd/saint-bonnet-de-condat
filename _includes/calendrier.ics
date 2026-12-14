@@ -1,0 +1,60 @@
+{%- comment -%}
+  Fichier iCalendar (.ics) des dates d'une actualité (rubrique « calendrier » de _data/infos_alertes.yml).
+  Appelé par les pages documents/infos-alertes/*.ics, dont le front matter donne la langue (lang) et l'ancre
+  de l'actualité (calendrier_de). Lignes terminées par CRLF (RFC 5545) : {{ CR }} en fin de ligne ;
+  ne pas ajouter d'espace en début de ligne.
+{%- endcomment -%}
+{%- assign CR = "%0D" | url_decode -%}
+{%- capture PV %}\;{% endcapture -%}
+{%- capture VG %}\,{% endcapture -%}
+{%- assign entree = nil -%}
+{%- for it in site.data.infos_alertes -%}
+{%- capture a -%}{{ it.date }}-{{ it.titre | slugify: "latin" }}{%- endcapture -%}
+{%- if a == page.calendrier_de %}{% assign entree = it %}{% break %}{% endif -%}
+{%- endfor -%}
+{%- assign cal = entree.calendrier -%}
+{%- assign langue = page.lang | default: "fr" -%}
+{%- assign t = site.data.langues[langue] -%}
+{%- assign tr = cal[langue] -%}
+{%- assign titre = tr.titre | default: cal.titre | default: entree.titre -%}
+{%- assign lieu = tr.lieu | default: cal.lieu -%}
+{%- assign description = tr.description | default: cal.description -%}
+{%- assign titre_ics = titre | replace: ";", PV | replace: ",", VG -%}
+{%- assign lieu_ics = lieu | replace: ";", PV | replace: ",", VG -%}
+{%- assign description_ics = description | replace: ";", PV | replace: ",", VG -%}
+{%- capture lien -%}{{ t.pages.infos_alertes | absolute_url }}#{{ page.calendrier_de }}{%- endcapture -%}
+{%- assign uid = cal.titre | default: entree.titre | slugify: "latin" -%}
+{%- assign stamp = entree.date | remove: "-" | append: "T000000Z" -%}
+BEGIN:VCALENDAR{{ CR }}
+VERSION:2.0{{ CR }}
+PRODID:-//Commune de Saint-Bonnet-de-Condat//Site officiel//FR{{ CR }}
+CALSCALE:GREGORIAN{{ CR }}
+METHOD:PUBLISH{{ CR }}
+BEGIN:VTIMEZONE{{ CR }}
+TZID:Europe/Paris{{ CR }}
+BEGIN:DAYLIGHT{{ CR }}
+TZOFFSETFROM:+0100{{ CR }}
+TZOFFSETTO:+0200{{ CR }}
+TZNAME:CEST{{ CR }}
+DTSTART:19700329T020000{{ CR }}
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU{{ CR }}
+END:DAYLIGHT{{ CR }}
+BEGIN:STANDARD{{ CR }}
+TZOFFSETFROM:+0200{{ CR }}
+TZOFFSETTO:+0100{{ CR }}
+TZNAME:CET{{ CR }}
+DTSTART:19701025T030000{{ CR }}
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU{{ CR }}
+END:STANDARD{{ CR }}
+END:VTIMEZONE{{ CR }}
+{% for d in cal.dates %}{% assign debut = d.debut | remove: "-" | remove: ":" | replace: " ", "T" | append: "00" %}BEGIN:VEVENT{{ CR }}
+UID:{{ debut }}-{{ uid }}@saint-bonnet-de-condat.fr{{ CR }}
+DTSTAMP:{{ stamp }}{{ CR }}
+DTSTART;TZID=Europe/Paris:{{ debut }}{{ CR }}
+{% if d.fin %}DTEND;TZID=Europe/Paris:{{ d.fin | remove: "-" | remove: ":" | replace: " ", "T" | append: "00" }}{{ CR }}
+{% endif %}SUMMARY:{{ titre_ics }}{{ CR }}
+{% if lieu %}LOCATION:{{ lieu_ics }}{{ CR }}
+{% endif %}DESCRIPTION:{% if description %}{{ description_ics }}\n\n{% endif %}{{ lien }}{{ CR }}
+URL:{{ lien }}{{ CR }}
+END:VEVENT{{ CR }}
+{% endfor %}END:VCALENDAR{{ CR }}

@@ -1,0 +1,46 @@
+{%- comment -%}
+  « Ajouter à mon calendrier » pour une actualité qui annonce des dates (rubrique « calendrier » de
+  _data/infos_alertes.yml). Paramètres : item (l'actualité), ancre (son ancre).
+  Fichier .ics : la page de documents/infos-alertes/ dont « calendrier_de » est l'ancre de l'actualité, dans la
+  langue de la page (voir README). Liens Google Agenda : un par date, heure de Paris.
+  Le bloc disparaît quand toutes les dates sont passées : à la construction du site, et dans le navigateur
+  (site.js, attributs data-calendrier-fin) ; une date passée disparaît aussi de la liste.
+{%- endcomment -%}
+{%- assign cal = include.item.calendrier -%}
+{%- assign langue = page.lang | default: "fr" -%}
+{%- assign t = site.data.langues[langue] -%}
+{%- assign C = t.calendrier -%}
+{%- assign tr = cal[langue] -%}
+{%- assign titre = tr.titre | default: cal.titre | default: include.item.titre -%}
+{%- assign lieu = tr.lieu | default: cal.lieu -%}
+{%- assign description = tr.description | default: cal.description -%}
+{%- assign maintenant = site.time | date: "%Y-%m-%d %H:%M" -%}
+{%- assign derniere = "" -%}
+{%- for d in cal.dates -%}
+{%- assign f = d.fin | default: d.debut -%}
+{%- if f > derniere %}{% assign derniere = f %}{% endif -%}
+{%- endfor -%}
+{%- if derniere >= maintenant -%}
+{%- assign fichier = site.pages | where: "calendrier_de", include.ancre | where: "lang", langue | first -%}
+{%- capture lien_actualite -%}{{ t.pages.infos_alertes | absolute_url }}#{{ include.ancre }}{%- endcapture -%}
+{%- capture details_google -%}{% if description %}{{ description }} {% endif %}{{ lien_actualite }}{%- endcapture -%}
+<details class="avis-calendrier" data-calendrier-fin="{{ derniere }}">
+    <summary class="bouton bouton--calendrier">{% include icone.html nom="calendrier" %}{{ C.bouton }}</summary>
+    <div class="avis-calendrier-corps">
+      {%- if fichier %}
+      <p><a class="lien-fleche" href="{{ fichier.url | relative_url }}" type="text/calendar">{% include icone.html nom="telecharger" %}{{ C.fichier }}</a><br>
+      <span class="avis-calendrier-aide">{% if cal.dates.size > 1 %}{{ C.fichier_aide_plusieurs }}{% else %}{{ C.fichier_aide_un }}{% endif %}</span></p>
+      {%- endif %}
+      <p class="avis-calendrier-google">{% if cal.dates.size > 1 %}{{ C.google_plusieurs }}{% else %}{{ C.google_un }}{% endif %}</p>
+      <ul class="avis-calendrier-dates">
+        {%- for d in cal.dates %}
+        {%- assign fin = d.fin | default: d.debut -%}
+        {%- assign debut_g = d.debut | remove: "-" | remove: ":" | replace: " ", "T" | append: "00" -%}
+        {%- assign fin_g = fin | remove: "-" | remove: ":" | replace: " ", "T" | append: "00" -%}
+        {%- assign heure = d.debut | date: C.heure_format | replace: " h 00", " h" | replace: " ", "&nbsp;" -%}
+        <li data-calendrier-fin="{{ fin }}"><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text={{ titre | url_encode }}&amp;dates={{ debut_g }}/{{ fin_g }}&amp;ctz=Europe%2FParis&amp;details={{ details_google | url_encode }}{% if lieu %}&amp;location={{ lieu | url_encode }}{% endif %}" target="_blank" rel="noopener">{% include date.html date=d.debut jour=true %}{{ C.heure_avant }}{{ heure }}{{ C.heure_apres }}<span class="visuellement-cache">{{ C.google_cache }}</span></a></li>
+        {%- endfor %}
+      </ul>
+    </div>
+  </details>
+{%- endif -%}
