@@ -1,0 +1,6 @@
+---
+layout: null
+lang: nl
+calendrier_de: "2026-12-14-decoration-des-sapins-de-la-commune-lundi-14-decembre-a-partir-de-15-heures"
+---
+{%- include calendrier.ics -%}
