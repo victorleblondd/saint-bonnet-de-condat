@@ -59,13 +59,34 @@ if (!SUPABASE || !reglages.cle_vapid || !CLE_SECRETE || !VAPID_PRIVEE) {
 const entetes = { apikey: CLE_SECRETE, 'Content-Type': 'application/json' };
 if (CLE_SECRETE.startsWith('eyJ')) entetes.Authorization = `Bearer ${CLE_SECRETE}`;
 
+// Supabase met en veille les projets gratuits peu utilisés : au réveil, la première requête peut échouer
+// (erreur 5xx, par exemple 526, ou service injoignable). On réessaie alors jusqu'à 3 fois, à 20 secondes d'intervalle.
+const SUPABASE_ESSAIS = 3;
+const SUPABASE_ATTENTE_MS = Number(env.SUPABASE_ATTENTE_MS || 20000);
+
 async function supabase(chemin, options = {}) {
-  const reponse = await fetch(`${SUPABASE}/rest/v1/${chemin}`, {
-    ...options,
-    headers: { ...entetes, ...(options.headers || {}) },
-  });
-  if (!reponse.ok) throw new Error(`Supabase ${reponse.status} : ${await reponse.text()}`);
-  return reponse.status === 204 ? null : reponse.json();
+  for (let essai = 0; ; essai += 1) {
+    let reponse;
+    try {
+      reponse = await fetch(`${SUPABASE}/rest/v1/${chemin}`, {
+        ...options,
+        headers: { ...entetes, ...(options.headers || {}) },
+      });
+    } catch (erreur) {
+      if (essai >= SUPABASE_ESSAIS) throw erreur;
+      console.log(`Supabase injoignable (${erreur.message}) : nouvel essai dans ${SUPABASE_ATTENTE_MS / 1000} s.`);
+      await new Promise((r) => setTimeout(r, SUPABASE_ATTENTE_MS));
+      continue;
+    }
+    if (reponse.status >= 500 && essai < SUPABASE_ESSAIS) {
+      await reponse.text().catch(() => '');
+      console.log(`Supabase ${reponse.status} : nouvel essai dans ${SUPABASE_ATTENTE_MS / 1000} s (${essai + 1}/${SUPABASE_ESSAIS}).`);
+      await new Promise((r) => setTimeout(r, SUPABASE_ATTENTE_MS));
+      continue;
+    }
+    if (!reponse.ok) throw new Error(`Supabase ${reponse.status} : ${(await reponse.text()).slice(0, 300)}`);
+    return reponse.status === 204 ? null : reponse.json();
+  }
 }
 const lireAbonnements = () => supabase('abonnements?select=endpoint,p256dh,auth');
 const supprimer = (endpoint) =>

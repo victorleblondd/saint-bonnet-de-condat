@@ -400,6 +400,21 @@ time, .chiffre { font-variant-numeric: tabular-nums; }
 .avis-texte[open] summary::before { transform: rotate(45deg); }
 .avis-texte-corps { margin-top: 10px; padding: 16px 18px 6px; border-radius: 10px; background: var(--surface-2); max-width: 80ch; }
 .avis-texte-corps table { font-size: .92rem; }
+/* « Ajouter à mon calendrier » (actualités datées) */
+.avis-calendrier { margin-top: 10px; }
+.avis-calendrier > summary { list-style: none; }
+.avis-calendrier > summary::-webkit-details-marker { display: none; }
+.bouton--calendrier { background: var(--surface); color: var(--accent); border-color: var(--ligne); }
+.bouton--calendrier:hover, .avis-calendrier[open] > .bouton--calendrier { border-color: var(--accent); background: var(--accent-pale); color: var(--accent); }
+.bouton--calendrier::after { content: ""; flex: none; width: 7px; height: 7px; margin: 0 2px 3px 2px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(45deg); transition: transform .15s; }
+.avis-calendrier[open] > .bouton--calendrier::after { margin: 3px 2px 0 2px; transform: rotate(-135deg); }
+.avis-calendrier-corps { margin-top: 10px; padding: 14px 18px 8px; border-radius: 10px; background: var(--surface-2); max-width: 62ch; }
+.avis-calendrier-corps p { margin: 0 0 10px; }
+.avis-calendrier-aide { font-size: .92rem; color: var(--encre-2); }
+.avis-calendrier-dates { margin: 0 0 8px; padding-left: 1.2em; }
+.avis-calendrier-dates li { margin: 0 0 6px; }
+@media (prefers-reduced-motion: reduce) { .bouton--calendrier::after { transition: none; } }
+@media print { .avis-calendrier { display: none; } }
 .avis--compact { padding: 16px 18px; }
 .avis--compact .avis-titre { font-size: 1.08rem; }
 .avis--compact .avis-resume { font-size: .97rem; }

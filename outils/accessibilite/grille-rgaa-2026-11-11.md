@@ -28,6 +28,12 @@ réduite ; rien ne reste caché sous l'encadré en bas de page) : critères 7.1,
 et encadré « Encombrants » mis à jour dans les trois langues, vérifiés à 320 px avec l'espacement du texte agrandi
 (chaque plage horaire reste sur une ligne, coupure de secours dans les cellules d'horaires).
 
+Mise à jour du 14 décembre 2026 : bouton « Ajouter à mon calendrier » sur les actualités datées (élément details
+natif ; fichier .ics et liens Google Agenda, avec le texte masqué « Google Agenda, nouvel onglet »). Vérifié dans les
+trois langues sur la page Infos & Alertes et le bloc d'actualités de l'accueil (validateur ; axe-core, thèmes clair et
+sombre, bloc ouvert : aucune violation ; 320, 640 et 1 280 px avec et sans l'espacement du texte agrandi : aucun
+débordement ; heures insécables) : critères 6.1, 7.1, 10.7 et 13.2 toujours conformes ; résultat inchangé.
+
 C = conforme · NC = non conforme · NA = non applicable
 
 ## Environnement et outils

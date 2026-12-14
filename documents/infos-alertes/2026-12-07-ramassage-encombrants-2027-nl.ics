@@ -1,0 +1,6 @@
+---
+layout: null
+lang: nl
+calendrier_de: "2026-12-07-ramassage-des-encombrants-reglement-et-calendrier-2027"
+---
+{%- include calendrier.ics -%}
