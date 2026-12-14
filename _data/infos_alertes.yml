@@ -16,6 +16,16 @@
 #    pdf: "AAAA-MM-JJ-sujet-court.pdf"    nom exact du fichier déposé
 #    bandeau_jusquau: "AAAA-MM-JJ"    facultatif : bandeau rouge sur l'accueil
 #                                     jusqu'à cette date incluse (alertes)
+#    calendrier:                      facultatif : bouton « Ajouter à mon calendrier »
+#      titre: "Titre dans l'agenda"
+#      lieu: "Saint-Bonnet-de-Condat" facultatif
+#      description: "…"               facultatif, texte simple
+#      dates:                         une ligne par date, heure de Paris
+#        - debut: "AAAA-MM-JJ HH:MM"
+#          fin: "AAAA-MM-JJ HH:MM"    facultatif
+#      en:                            traductions (titre, lieu, description)
+#      nl:
+#    Fichier .ics : voir le README, « Ajouter à mon calendrier ».
 #    texte: |                         texte complet de l'actualité
 #      <p>…</p>
 #    en:                              traduction anglaise (pages /en/)
@@ -44,6 +54,18 @@
   titre: "Décoration des sapins de la commune : lundi 14 décembre à partir de 15 heures"
   resume: "Toutes les personnes qui souhaitent participer à la décoration des sapins sont les bienvenues. L'après-midi se terminera par un petit goûter offert par la municipalité."
   pdf: "2026-12-14-decoration-des-sapins.pdf"
+  calendrier:
+    titre: "Décoration des sapins de la commune"
+    lieu: "Saint-Bonnet-de-Condat"
+    description: "À partir de 15 heures. Toutes les personnes qui souhaitent y participer sont les bienvenues. L'après-midi se terminera par un petit goûter offert par la municipalité."
+    dates:
+      - debut: "2026-12-14 15:00"
+    en:
+      titre: "Decorating the municipality's Christmas trees"
+      description: "From 15:00. Everyone who would like to take part is welcome. The afternoon will end with a snack offered by the municipality."
+    nl:
+      titre: "Versieren van de kerstbomen van de gemeente"
+      description: "Vanaf 15.00 uur. Iedereen die wil meedoen, is van harte welkom. De middag wordt afgesloten met een hapje en een drankje, aangeboden door de gemeente."
   texte: |
     <p><strong>Décoration des sapins de la commune</strong></p>
     <p><strong>Lundi 14 décembre, à partir de 15&nbsp;heures.</strong></p>
@@ -246,6 +268,23 @@
   titre: "Ramassage des encombrants : règlement et calendrier 2027"
   resume: "Règlement et calendrier 2027 du ramassage des encombrants : six collectes à 8 heures, la première le vendredi 26 février 2027, sur inscription préalable auprès du secrétariat de mairie."
   pdf: "2026-12-07-ramassage-encombrants-2027.pdf"
+  calendrier:
+    titre: "Ramassage des encombrants"
+    lieu: "Saint-Bonnet-de-Condat"
+    description: "Ramassage des objets encombrants à 8 heures, sur inscription préalable auprès du secrétariat de mairie (04 71 78 41 64). Objets à déposer devant le domicile, le matin du ramassage."
+    dates:
+      - debut: "2027-02-26 08:00"
+      - debut: "2027-04-23 08:00"
+      - debut: "2027-06-25 08:00"
+      - debut: "2027-08-27 08:00"
+      - debut: "2027-10-29 08:00"
+      - debut: "2027-12-17 08:00"
+    en:
+      titre: "Bulky waste collection"
+      description: "Bulky items collected at 8:00, subject to prior registration with the town hall office (04 71 78 41 64). Items must be left in front of the home on the morning of the collection."
+    nl:
+      titre: "Inzameling van grofvuil"
+      description: "Grofvuil wordt om 8.00 uur opgehaald, na inschrijving vooraf bij het secretariaat van het gemeentehuis (04 71 78 41 64). Het grofvuil moet op de ochtend van de ophaalronde voor de woning worden gezet."
   texte: |
     <p><strong>Ramassage des encombrants – Année 2027</strong></p>
     <p>Vous trouverez ci-dessous le règlement ainsi que le calendrier des ramassages des encombrants pour l'année 2027.</p>
