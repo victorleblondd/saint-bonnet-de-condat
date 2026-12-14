@@ -38,6 +38,37 @@
 #  Les actualités sans PDF affichent ce texte.
 # =====================================================================
 
+- date: "2026-12-14"
+  type: info
+  theme: vie
+  titre: "Décoration des sapins de la commune : lundi 14 décembre à partir de 15 heures"
+  resume: "Toutes les personnes qui souhaitent participer à la décoration des sapins sont les bienvenues. L'après-midi se terminera par un petit goûter offert par la municipalité."
+  pdf: "2026-12-14-decoration-des-sapins.pdf"
+  texte: |
+    <p><strong>Décoration des sapins de la commune</strong></p>
+    <p><strong>Lundi 14 décembre, à partir de 15&nbsp;heures.</strong></p>
+    <p>Toutes les personnes qui souhaitent y participer sont les bienvenues.</p>
+    <p>Nous clôturerons cette après-midi déco par un petit goûter offert par la municipalité.</p>
+    <p>La municipalité</p>
+  en:
+    titre: "Decorating the municipality's Christmas trees: Monday 14 December from 15:00"
+    resume: "Everyone who would like to help decorate the Christmas trees is welcome. The afternoon will end with a snack offered by the municipality."
+    texte: |
+      <p><strong>Decorating the municipality's Christmas trees</strong></p>
+      <p><strong>Monday 14 December, from 15:00.</strong></p>
+      <p>Everyone who would like to take part is welcome.</p>
+      <p>We will round off this decorating afternoon with a snack offered by the municipality.</p>
+      <p>The municipality</p>
+  nl:
+    titre: "Versieren van de kerstbomen van de gemeente: maandag 14 december vanaf 15.00 uur"
+    resume: "Iedereen die wil helpen de kerstbomen te versieren is welkom. De middag wordt afgesloten met een hapje en een drankje, aangeboden door de gemeente."
+    texte: |
+      <p><strong>Versieren van de kerstbomen van de gemeente</strong></p>
+      <p><strong>Maandag 14 december, vanaf 15.00&nbsp;uur.</strong></p>
+      <p>Iedereen die wil meedoen, is van harte welkom.</p>
+      <p>We sluiten deze versiermiddag af met een hapje en een drankje, aangeboden door de gemeente.</p>
+      <p>Het gemeentebestuur</p>
+
 - date: "2026-12-11"
   type: info
   theme: vie
