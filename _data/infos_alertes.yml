@@ -48,6 +48,40 @@
 #  Les actualités sans PDF affichent ce texte.
 # =====================================================================
 
+- date: "2026-12-17"
+  type: info
+  theme: vie
+  titre: "Fermeture de la mairie à partir du 23 décembre : réouverture le lundi 4 janvier"
+  resume: "Le secrétariat de mairie sera fermé à partir du 23 décembre et rouvrira le lundi 4 janvier 2027 à 9 heures. Pour toute urgence, le maire ou les adjoints sont joignables sur leur téléphone portable."
+  pdf: "2026-12-17-fermeture-mairie.pdf"
+  texte: |
+    <p><strong>Secrétariat de mairie</strong></p>
+    <p><strong>Fermeture</strong></p>
+    <p>Le secrétariat de mairie sera fermé <strong>à partir du 23 décembre.</strong></p>
+    <p>Il réouvrira le <strong>lundi 4 janvier à 9&nbsp;heures.</strong></p>
+    <p>Toute l'équipe de la municipalité vous souhaite de bonnes fêtes&nbsp;!</p>
+    <p>Pour toute urgence, le Maire ou les Adjoints sont joignables sur leur téléphone portable.</p>
+  en:
+    titre: "Town hall closed from 23 December: reopening on Monday 4 January"
+    resume: "The town hall office will be closed from 23 December and will reopen on Monday 4 January 2027 at 9:00. In an emergency, the mayor or the deputy mayors can be reached on their mobile phones."
+    texte: |
+      <p><strong>Town hall office</strong></p>
+      <p><strong>Closure</strong></p>
+      <p>The town hall office will be closed <strong>from 23 December.</strong></p>
+      <p>It will reopen on <strong>Monday 4 January at 9:00.</strong></p>
+      <p>The whole municipal team wishes you happy holidays!</p>
+      <p>In an emergency, the Mayor or the Deputy Mayors can be reached on their mobile phones.</p>
+  nl:
+    titre: "Gemeentehuis gesloten vanaf 23 december: weer open op maandag 4 januari"
+    resume: "Het gemeentehuis is gesloten vanaf 23 december en gaat weer open op maandag 4 januari 2027 om 9.00 uur. In dringende gevallen zijn de burgemeester of de wethouders mobiel bereikbaar."
+    texte: |
+      <p><strong>Secretariaat van het gemeentehuis</strong></p>
+      <p><strong>Sluiting</strong></p>
+      <p>Het secretariaat van het gemeentehuis is gesloten <strong>vanaf 23 december.</strong></p>
+      <p>Het gaat weer open op <strong>maandag 4 januari om 9.00&nbsp;uur.</strong></p>
+      <p>Het hele gemeenteteam wenst u fijne feestdagen!</p>
+      <p>In dringende gevallen zijn de burgemeester of de wethouders bereikbaar op hun mobiele telefoon.</p>
+
 - date: "2026-12-14"
   type: info
   theme: vie

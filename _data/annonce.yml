@@ -10,9 +10,9 @@
 #                                  sur les pages anglaises et néerlandaises)
 # =====================================================================
 
-message: "Fermeture exceptionnelle de la mairie et du Point Poste le jeudi 10 décembre"
-jusquau: "2026-12-10"
+message: "Fermeture de la mairie à partir du 23 décembre : réouverture le lundi 4 janvier à 9 heures"
+jusquau: "2027-01-03"
 en:
-  message: "Town hall and post office counter exceptionally closed on Thursday 10 December"
+  message: "Town hall closed from 23 December: reopening on Monday 4 January at 9:00"
 nl:
-  message: "Gemeentehuis en postpunt uitzonderlijk gesloten op donderdag 10 december"
+  message: "Gemeentehuis gesloten vanaf 23 december: weer open op maandag 4 januari om 9.00 uur"
