@@ -9,6 +9,7 @@
 # - Un fichier déjà présent dans le site n'est jamais téléchargé une deuxième fois.
 
 # Infos & Alertes : affiches et documents de la mairie
+https://panneau-pocket.s3.gra.perf.cloud.ovh.net/cache/sign_image/14285221886b238e7ae2c343.20230824-1797492346.jpg/272ac58f28bb318d371eb7848ae5106b  documents/infos-alertes/2026-12-17-fermeture-mairie.pdf
 https://panneau-pocket.s3.gra.perf.cloud.ovh.net/cache/sign_image/20368016916b1dc2b96c1a92.52064911-1797112505.jpg/f7ce3809590e17c0dbc549112a1dee59  documents/infos-alertes/2026-12-14-decoration-des-sapins.pdf
 https://panneau-pocket.s3.gra.perf.cloud.ovh.net/cache/sign_image/18421988936b1bdd1fc38561.71417103-1796988191.jpg/dec6a4952a54dd785bccd1072f8d238b  documents/infos-alertes/2026-12-11-recensement-population.pdf
 https://panneau-pocket.s3.gra.perf.cloud.ovh.net/cache/sign_image/4895473926b1bc2f692ad93.02299423-1796981494.jpg/cad866a1a72a9995101f5147eeb4918d  documents/infos-alertes/2026-12-11-la-commune-recrute.pdf
