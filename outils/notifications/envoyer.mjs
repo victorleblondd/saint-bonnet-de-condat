@@ -59,10 +59,17 @@ if (!SUPABASE || !reglages.cle_vapid || !CLE_SECRETE || !VAPID_PRIVEE) {
 const entetes = { apikey: CLE_SECRETE, 'Content-Type': 'application/json' };
 if (CLE_SECRETE.startsWith('eyJ')) entetes.Authorization = `Bearer ${CLE_SECRETE}`;
 
-// Supabase met en veille les projets gratuits peu utilisés : au réveil, la première requête peut échouer
-// (erreur 5xx, par exemple 526, ou service injoignable). On réessaie alors jusqu'à 3 fois, à 20 secondes d'intervalle.
-const SUPABASE_ESSAIS = 3;
-const SUPABASE_ATTENTE_MS = Number(env.SUPABASE_ATTENTE_MS || 20000);
+// Supabase met en veille les projets gratuits peu utilisés : au réveil, les premières requêtes peuvent échouer
+// (erreur 5xx, par exemple 526, ou service injoignable), parfois plus d'une minute (17/12/2026). On réessaie alors
+// jusqu'à 6 fois, à 30 secondes d'intervalle (3 minutes environ) ; un envoi automatique réveille aussi Supabase
+// dès son début, pendant l'attente de la mise en ligne de l'actualité.
+const SUPABASE_ESSAIS = 6;
+const SUPABASE_ATTENTE_MS = Number(env.SUPABASE_ATTENTE_MS || 30000);
+const uneLigne = (texte) => {
+  const t = String(texte).replace(/\s+/g, ' ').trim();
+  const titre = t.match(/<title>([^<]*)<\/title>/i);
+  return (titre ? titre[1].trim() : t).slice(0, 300);
+};
 
 async function supabase(chemin, options = {}) {
   for (let essai = 0; ; essai += 1) {
@@ -84,7 +91,7 @@ async function supabase(chemin, options = {}) {
       await new Promise((r) => setTimeout(r, SUPABASE_ATTENTE_MS));
       continue;
     }
-    if (!reponse.ok) throw new Error(`Supabase ${reponse.status} : ${(await reponse.text()).slice(0, 300)}`);
+    if (!reponse.ok) throw new Error(`Supabase ${reponse.status} : ${uneLigne(await reponse.text())}`);
     return reponse.status === 204 ? null : reponse.json();
   }
 }
@@ -192,10 +199,16 @@ async function principal() {
     if (/\[sans notification\]/i.test(env.MESSAGE_COMMIT || '')) fin('Commit marqué [sans notification] : rien à envoyer.');
     messages = nouveauxAvis(avisA(env.AVANT), avisA(env.APRES)).map(messageAvis);
     if (messages.length === 0) fin('Aucun nouvel avis : rien à envoyer.');
+    // Réveil de Supabase pendant l'attente de la mise en ligne (une à deux minutes) ; les abonnés sont relus à l'envoi.
+    const reveil = lireAbonnements().then(
+      (abonnes) => console.log(`Supabase prêt : ${abonnes.length} abonné(s).`),
+      (erreur) => console.log(`::warning::Supabase pas encore prêt (${uneLigne(erreur.message)}) : nouvelle lecture au moment de l'envoi.`),
+    );
     for (const m of messages) {
       const enLigne = await attendreSite(m.ancre);
       console.log(enLigne ? `Avis en ligne : ${m.ancre}` : `::warning::Avis pas encore visible en ligne (${m.ancre}) : envoi quand même.`);
     }
+    await reveil;
   } else {
     fin(`Événement « ${evenement} » : rien à envoyer.`);
   }
