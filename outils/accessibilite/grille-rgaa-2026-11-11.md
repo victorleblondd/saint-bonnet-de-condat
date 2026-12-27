@@ -34,6 +34,14 @@ trois langues sur la page Infos & Alertes et le bloc d'actualités de l'accueil 
 sombre, bloc ouvert : aucune violation ; 320, 640 et 1 280 px avec et sans l'espacement du texte agrandi : aucun
 débordement ; heures insécables) : critères 6.1, 7.1, 10.7 et 13.2 toujours conformes ; résultat inchangé.
 
+Mise à jour du 27 décembre 2026 : n°2 de *La Gazette des Saint-Bonnetoux* (19 articles en trois langues, 19 photos,
+PDF à ouvrir depuis la page du bulletin). Chaque photo d'article a son alternative dans la langue de la page ; les
+photos et icônes des cartes sont décoratives (`alt=""`, `aria-hidden`). Aucune image texte ni légendée : les affiches
+de la Gazette n'ont pas été reprises en image. Tout le contenu du PDF est sur le site, dans les articles et les pages du
+sommaire. Vérifié dans les trois langues (validateur ; axe-core, thèmes clair et sombre : aucune violation ; 320, 640 et
+1 280 px avec et sans l'espacement du texte agrandi : aucun débordement) : critères 1.1, 1.2, 1.3, 8.7, 9.1, 10.11,
+10.12, 13.3 et 13.4 toujours conformes ; résultat inchangé.
+
 C = conforme · NC = non conforme · NA = non applicable
 
 ## Environnement et outils
@@ -67,7 +75,7 @@ modification, les 113 fichiers publiés ont été comparés un à un avec ceux d
 
 | Critère | Statut | Remarque |
 |---|---|---|
-| 1.1 Alternative des images porteuses d'information | C | Blason, logo du Cézallier, logos de la page Tourisme, logos de la page Vie locale ; alternatives traduites dans les pages anglaises et néerlandaises |
+| 1.1 Alternative des images porteuses d'information | C | Blason, logo du Cézallier, logos de la page Tourisme, logos de la page Vie locale, photos des articles du bulletin ; alternatives traduites dans les pages anglaises et néerlandaises |
 | 1.2 Images de décoration ignorées | C | Icônes SVG en `aria-hidden="true"` (dont le globe et les drapeaux du sélecteur de langue : le nom de la langue est donné en texte ; icônes des liens Komoot), photos du diaporama en fond CSS dans un bloc masqué |
 | 1.3 Pertinence des alternatives | C | |
 | 1.4 CAPTCHA et images-test | NA | |
@@ -201,7 +209,7 @@ modification, les 113 fichiers publiés ont été comparés un à un avec ceux d
 |---|---|---|
 | 13.1 Limites de temps | NA | |
 | 13.2 Nouvelle fenêtre sans action de l'utilisateur | C | |
-| 13.3 Version accessible des documents bureautiques | C | Affiches PDF (images, en français) : texte complet sur la page, en français, et traduit sur les pages anglaise et néerlandaise ; fiche PDF du Parc des Volcans : contenu de tiers |
+| 13.3 Version accessible des documents bureautiques | C | Affiches PDF (images, en français) : texte complet sur la page, en français, et traduit sur les pages anglaise et néerlandaise ; PDF de la Gazette n°2 : contenu repris en entier dans les articles et les pages du sommaire ; fiche PDF du Parc des Volcans : contenu de tiers |
 | 13.4 Même information dans la version accessible | C | Traductions des 21 actualités vérifiées avec toutes les informations de l'affiche (dates, heures, lieux, numéros) |
 | 13.5 Alternative aux contenus cryptiques | C | Symboles ⋯ et ⋮ (page Notifications) : texte masqué « trois points » / « three dots » / « drie puntjes » |
 | 13.6 Pertinence de l'alternative | C | |
