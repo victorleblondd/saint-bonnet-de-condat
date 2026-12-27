@@ -100,13 +100,26 @@ réglages dans `manifest.webmanifest`) et recevoir les actualités de la mairie 
 | Bandeau d'annonce temporaire de l'accueil (texte, dernier jour d'affichage) | `_data/annonce.yml` |
 | Photos du diaporama de l'accueil (mairie, camping, village sous la neige, coucher de soleil) | `index.html` (rubrique `heros`), photos dans `assets/images/`, cadrage dans `assets/css/site.css` |
 | Notifications : adresse Supabase et clés publiques | `_config.yml` (rubrique `notifications`) |
-| Articles du bulletin municipal | `_posts/AAAA-MM-JJ-titre.html` (un fichier par article), traductions dans `_posts/en/` et `_posts/nl/` |
+| Articles du bulletin municipal | `_posts/AAAA-MM-JJ-titre.html` (un fichier par article), traductions dans `_posts/en/` et `_posts/nl/`, photos dans `assets/images/gazette-2/` : voir « Bulletin municipal » |
+| Mot du maire, sommaire et PDF de la Gazette | `bulletin-municipal.html`, `en/newsletter.html`, `nl/gemeentekrant.html`, PDF dans `documents/bulletin-municipal/` |
 | Professionnels de santé et de bien-être | `vie-locale.html` (rubrique `sante-bien-etre`), logos dans `assets/images/vie-locale/` |
 | Établissements de la page Tourisme | `tourisme.html`, logos dans `assets/images/tourisme/` |
 | Liens Komoot de la page Tourisme (randonnée, course à pied, vélo…) | `tourisme.html`, `en/tourism.html`, `nl/toerisme.html` (section `itineraires`) : voir « Page Tourisme » |
 | Pages | `mairie.html`, `vie-pratique.html`, `vie-locale.html`, `tourisme.html`, `decouvrir.html`… |
 | Apparence | `assets/css/site.css` |
 | État d'accessibilité (bas de chaque page, page Accessibilité) | `_data/accessibilite.yml` |
+
+## Bulletin municipal
+
+*La Gazette des Saint-Bonnetoux* paraît deux fois par an. La page `bulletin-municipal.html` (et ses versions `en/newsletter.html`,
+`nl/gemeentekrant.html`) présente chaque numéro, le plus récent en haut : mot du maire, bouton du PDF, sommaire, articles.
+
+- **Numéro d'un article** : `gazette: 2` dans l'en-tête des articles du n°2 (les articles du n°1 n'ont pas ce champ).
+- **Ordre des cartes** : date et heure de l'article, le plus récent en premier. Un article daté dans le futur n'est pas publié.
+- **Photo de la carte** : `image_carte` (chemin de la photo) et, au besoin, `image_cadrage` (par exemple `"center 12%"`).
+- **Photos dans un article** : `<p class="photo">` pour une photo seule, `<div class="photos">` pour une rangée de photos de même
+  hauteur ; `--r` est la largeur de la photo divisée par sa hauteur, et une photo en hauteur porte la classe `photo-portrait`.
+- **PDF** : tout son contenu est aussi sur le site, dans les articles et les pages du sommaire (accessibilité).
 
 ## Accessibilité
 
@@ -179,9 +192,10 @@ puis refaire l'évaluation d'accessibilité.
 - `_layouts/` : gabarits communs (en-tête, pied de page, pages, articles)
 - `_includes/` : éléments réutilisés (avis, cartes, horaires, icônes, dates et heures en trois langues)
 - `en/`, `nl/` : pages en anglais et en néerlandais
-- `assets/images/` : photos du site
+- `assets/images/` : photos du site (`gazette-2/` : photos des articles du n°2 de la Gazette)
 - `documents/infos-alertes/` : actualités en PDF
 - `documents/affichage-legal/` : documents de l'affichage légal en PDF
+- `documents/bulletin-municipal/` : La Gazette des Saint-Bonnetoux en PDF
 
 ## Nom de domaine
 
@@ -198,6 +212,8 @@ Blason du Cantal : dessin de Gretaz et contributeurs (Wikimedia Commons), licenc
 Photo du camping (diaporama de l'accueil, `assets/images/camping.jpg`) : [Camping La Santoire](https://www.campinglasantoire.fr/en/),
 photo de son site, réduite à 1 400 px. Photos de la mairie, du village sous la neige et du coucher de soleil :
 fournies par Victor Leblond.
+
+Photos des articles du n°2 de *La Gazette des Saint-Bonnetoux* (`assets/images/gazette-2/`) : reprises du PDF de la Gazette.
 
 Archives de la page Tourisme (non publiées depuis le 11 novembre 2026, voir la v1.11.0) — randonnées : fiches, tracés
 et documents de l'office de tourisme Destination Haut Cantal (base Apidae) ; niveaux de difficulté du Parc naturel
