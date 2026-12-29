@@ -53,6 +53,9 @@
       {%- if d.numero %}
       <span>{{ AL.numero }} {{ d.numero }}</span>
       {%- endif %}
+      {%- if d.mis_en_ligne %}
+      <span>{{ AL.mis_en_ligne }} <time datetime="{{ d.mis_en_ligne }}">{% include date.html date=d.mis_en_ligne %}</time></span>
+      {%- endif %}
     </div>
     <h3 class="avis-titre"><a href="{{ lien }}" target="_blank" rel="noopener">{{ titre_doc }}<span class="visuellement-cache">{{ AL.pdf_cache }}</span></a></h3>
     <p class="avis-actions"><a class="bouton bouton--pdf" href="{{ lien }}" target="_blank" rel="noopener">{% include icone.html nom="document" %}{{ AL.ouvrir }}<span class="visuellement-cache">{{ t.pdf_avant_titre }}{{ titre_doc }}{{ t.pdf_apres_titre }}</span></a></p>
