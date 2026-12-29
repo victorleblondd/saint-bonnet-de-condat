@@ -47,8 +47,9 @@ s'affichent. Le contenu du fichier vient de `_includes/calendrier.ics` (lignes t
 1. Déposer le PDF dans le dossier `documents/affichage-legal/`, nommé `AAAA-MM-JJ-sujet-court.pdf`.
 2. Ouvrir `_data/affichage_legal.yml` et copier le modèle **en tête de la liste `documents`** :
    date, type (`arrete-municipal`, `arrete-prefectoral`, `deliberation`, `proces-verbal` ou `divers`),
-   numéro (facultatif), titre, nom du PDF. Si le PDF est scanné ou en image, recopier le texte du document
-   dans `texte` (accessibilité).
+   numéro (facultatif), titre, nom du PDF ; pour un arrêté de la commune, aussi la date de mise en ligne
+   (`mis_en_ligne`), affichée à côté du document (article R. 2131-1 du CGCT). Si le PDF est scanné ou en image,
+   recopier le texte du document dans `texte` (accessibilité).
 
 Les années proposées dans le filtre se règlent dans le même fichier (`annees`).
 Un document disponible en ligne peut aussi être récupéré par `outils/fichiers-a-recuperer.txt`.
