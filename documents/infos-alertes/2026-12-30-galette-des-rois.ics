@@ -1,0 +1,6 @@
+---
+layout: null
+lang: fr
+calendrier_de: "2026-12-30-galette-des-rois-avec-les-voeux-du-maire-dimanche-10-janvier-a-14-h-30"
+---
+{%- include calendrier.ics -%}

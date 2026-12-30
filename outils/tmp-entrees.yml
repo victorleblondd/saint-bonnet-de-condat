@@ -1,0 +1,82 @@
+- date: "2026-12-30"
+  type: info
+  theme: vie
+  titre: "Galette des rois avec les vœux du maire : dimanche 10 janvier à 14 h 30"
+  resume: "Venez partager la galette des rois avec les vœux du maire, le dimanche 10 janvier 2027 à 14 h 30, à la salle polyvalente."
+  pdf: "2026-12-30-galette-des-rois.pdf"
+  calendrier:
+    titre: "Galette des rois et vœux du maire"
+    lieu: "Salle polyvalente, Saint-Bonnet-de-Condat"
+    description: "Venez partager la galette avec nous !"
+    dates:
+      - debut: "2027-01-10 14:30"
+    en:
+      titre: "Epiphany cake and the mayor's New Year wishes"
+      lieu: "Multi-purpose room (salle polyvalente), Saint-Bonnet-de-Condat"
+      description: "Come and share the Epiphany cake with us!"
+    nl:
+      titre: "Driekoningentaart en nieuwjaarswensen van de burgemeester"
+      lieu: "Multifunctionele zaal (salle polyvalente), Saint-Bonnet-de-Condat"
+      description: "Kom samen met ons de driekoningentaart delen!"
+  texte: |
+    <p><strong>Saint-Bonnet-de-Condat</strong></p>
+    <p><strong>Galette des rois</strong> avec les vœux du maire</p>
+    <p><strong>Dimanche 10 janvier 2027 à 14&nbsp;h&nbsp;30</strong><br>Salle polyvalente</p>
+    <p>Venez partager la galette avec nous&nbsp;!</p>
+  en:
+    titre: "Epiphany cake with the mayor's New Year wishes: Sunday 10 January at 14:30"
+    resume: "Come and share the Epiphany cake, with the mayor's New Year wishes, on Sunday 10 January 2027 at 14:30 in the multi-purpose room."
+    texte: |
+      <p><strong>Saint-Bonnet-de-Condat</strong></p>
+      <p><strong>Epiphany cake</strong> (<span lang="fr">galette des rois</span>) with the mayor's New Year wishes</p>
+      <p><strong>Sunday 10 January 2027 at 14:30</strong><br>Multi-purpose room</p>
+      <p>Come and share the cake with us!</p>
+  nl:
+    titre: "Driekoningentaart met de nieuwjaarswensen van de burgemeester: zondag 10 januari om 14.30 uur"
+    resume: "Kom samen de driekoningentaart delen, met de nieuwjaarswensen van de burgemeester, op zondag 10 januari 2027 om 14.30 uur in de multifunctionele zaal."
+    texte: |
+      <p><strong>Saint-Bonnet-de-Condat</strong></p>
+      <p><strong>Driekoningentaart</strong> (<span lang="fr">galette des rois</span>) met de nieuwjaarswensen van de burgemeester</p>
+      <p><strong>Zondag 10 januari 2027 om 14.30&nbsp;uur</strong><br>Multifunctionele zaal</p>
+      <p>Kom samen met ons de taart delen!</p>
+
+- date: "2026-12-30"
+  type: info
+  theme: vie
+  titre: "Vigilance jaune neige-verglas : jeudi 31 décembre à partir de 6 heures"
+  resume: "Météo-France place le Cantal en vigilance jaune neige-verglas le jeudi 31 décembre à partir de 6 h et jusque dans la nuit du jeudi au vendredi 1er janvier. Soyez vigilants dans vos déplacements."
+  pdf: "2026-12-30-vigilance-jaune-neige-verglas.pdf"
+  texte: |
+    <p>Le département du Cantal est placé par Météo-France en <strong>vigilance jaune</strong> pour risques de neige-verglas, le <strong>jeudi 31 décembre 2026 à partir de 6&nbsp;h</strong> et jusque dans la nuit du jeudi au vendredi 1<sup>er</sup> janvier 2027.</p>
+    <p>Soyez vigilants dans vos déplacements et si vous pratiquez des activités sensibles à ces risques.</p>
+    <p><strong>Vigilance neige-verglas</strong></p>
+    <p>Restez vigilants si vous pratiquez des activités qui vous exposent à ce risque.</p>
+    <ul>
+      <li>Respectez les consignes de sécurité.</li>
+      <li>Informez-vous auprès de Météo-France (<a href="https://vigilance.meteofrance.fr/fr/cantal">vigilance météo du Cantal</a>) et des autorités.</li>
+    </ul>
+  en:
+    titre: "Yellow snow and ice warning: Thursday 31 December from 6:00"
+    resume: "Météo-France has placed the Cantal under a yellow snow and ice warning on Thursday 31 December from 6:00 and into the night of Thursday to Friday 1 January. Take care when travelling."
+    texte: |
+      <p>Météo-France has placed the Cantal department under a <strong>yellow warning</strong> for snow and ice, on <strong>Thursday 31 December 2026 from 6:00</strong> and into the night of Thursday to Friday 1 January 2027.</p>
+      <p>Take care when travelling and if you take part in activities that are sensitive to these risks.</p>
+      <p><strong>Snow and ice warning</strong></p>
+      <p>Stay alert if you take part in activities that expose you to this risk.</p>
+      <ul>
+        <li>Follow the safety instructions.</li>
+        <li>Check the information from Météo-France (<a href="https://vigilance.meteofrance.fr/fr/cantal" hreflang="fr">weather warnings for the Cantal</a>, in French) and from the authorities.</li>
+      </ul>
+  nl:
+    titre: "Code geel voor sneeuw en ijzel: donderdag 31 december vanaf 6.00 uur"
+    resume: "Météo-France geeft voor de Cantal code geel af voor sneeuw en ijzel, op donderdag 31 december vanaf 6.00 uur en tot in de nacht van donderdag op vrijdag 1 januari. Wees voorzichtig onderweg."
+    texte: |
+      <p>Météo-France geeft voor het departement Cantal <strong>code geel</strong> af voor sneeuw en ijzel, op <strong>donderdag 31 december 2026 vanaf 6.00&nbsp;uur</strong> en tot in de nacht van donderdag op vrijdag 1 januari 2027.</p>
+      <p>Wees voorzichtig onderweg en bij activiteiten die gevoelig zijn voor deze risico's.</p>
+      <p><strong>Waarschuwing voor sneeuw en ijzel</strong></p>
+      <p>Blijf alert bij activiteiten waarbij u aan dit risico wordt blootgesteld.</p>
+      <ul>
+        <li>Volg de veiligheidsvoorschriften op.</li>
+        <li>Raadpleeg de informatie van Météo-France (<a href="https://vigilance.meteofrance.fr/fr/cantal" hreflang="fr">weerwaarschuwingen voor de Cantal</a>, in het Frans) en van de autoriteiten.</li>
+      </ul>
+
