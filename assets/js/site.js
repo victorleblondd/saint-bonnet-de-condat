@@ -209,7 +209,7 @@
       var tout = filtres.querySelector('[data-filtre="tout"]');
       if (tout) { tout.click(); }
     }
-    var details = cible.querySelector('details');
+    var details = cible.querySelector('details:not(.avis-calendrier)');
     if (details) { details.open = true; }
   }
   ouvrirCible();
