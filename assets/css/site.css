@@ -243,7 +243,8 @@ time, .chiffre { font-variant-numeric: tabular-nums; }
 .bandeau-alerte .icone { width: 1.6em; height: 1.6em; }
 .bandeau-alerte-texte { flex: 1 1 320px; display: grid; gap: 2px; }
 .bandeau-alerte-titre { font-weight: 800; font-size: 1.08rem; }
-.bandeau-alerte a { color: inherit; font-weight: 700; }
+.bandeau-alerte a { font-weight: 700; }
+.bandeau-alerte a:not(.bouton) { color: inherit; }
 
 /* ---------- Héros (accueil) : diaporama de quatre photos ---------- */
 .heros {
