@@ -9,6 +9,8 @@
 # - Un fichier déjà présent dans le site n'est jamais téléchargé une deuxième fois.
 
 # Infos & Alertes : affiches et documents de la mairie
+https://panneau-pocket.s3.gra.perf.cloud.ovh.net/cache/sign_image/20087613286b3915c62b14c8.00257571-1798903238.jpg/efd1e7afd9f9b5a3fe23b9d4c3d976ed  documents/infos-alertes/2027-01-02-coupures-electricite-telephone.pdf
+https://panneau-pocket.s3.gra.perf.cloud.ovh.net/cache/sign_image/8329145076b37bc49417255.41104783-1798814793.jpg/a08ee96394f567439af33be5898ef54b  documents/infos-alertes/2027-01-01-voeux-de-la-municipalite.pdf
 https://panneau-pocket.s3.gra.perf.cloud.ovh.net/cache/sign_image/14984627956b350e49068799.35635323-1798639177.jpg/231ec352af54eb579c1250e8f3cacfca  documents/infos-alertes/2026-12-30-galette-des-rois.pdf
 https://panneau-pocket.s3.gra.perf.cloud.ovh.net/cache/sign_image/5151111116b3504dde889b0.59373138-1798636765.jpg/e22324ec9bec1d76db0f9c91ec6dfe4a  documents/infos-alertes/2026-12-30-vigilance-jaune-neige-verglas.pdf
 https://panneau-pocket.s3.gra.perf.cloud.ovh.net/cache/sign_image/14285221886b238e7ae2c343.20230824-1797492346.jpg/272ac58f28bb318d371eb7848ae5106b  documents/infos-alertes/2026-12-17-fermeture-mairie.pdf
